@@ -1,0 +1,473 @@
+CSUS Programming Contest System
+Date: Domingo, 18 de Setembro de 2011 22h49min8s AMT
+Version 9.1.6 20100929 (Wednesday, September 29th 2010 03:53 UTC) Java ver 1.6.0_24 build 2136 Windows 7 6.1 (amd64) 
+
+Standings XML  Report
+
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<contestStandings>
+  <standingsHeader currentDate="Sun Sep 18 22:49:08 AMT 2011" generatorId="$Id: DefaultScoringAlgorithm.java 1857 2009-04-10 05:12:32Z boudreat $" groupCount="1" medianProblemsSolved="1" problemCount="9" problemsAttempted="6" siteCount="1" systemName="CSUS Programming Contest System" systemURL="http://pc2.ecs.csus.edu/" systemVersion="9.1.6 20100929 build 2136" title="Maratona de Programação - Sede Porto Velho/RO - Faculdade Porto Velho." totalAttempts="133" totalSolved="12">
+    <groupList/>
+    <colorList>
+      <colors id="1" siteNum="1">
+        <problem color="ROXO" id="1"/>
+        <problem color="BRANCO" id="2"/>
+        <problem color="AMARELO" id="3"/>
+        <problem color="CINZA" id="4"/>
+        <problem color="VERDE" id="5"/>
+        <problem color="ROSA" id="6"/>
+        <problem color="BEGE" id="7"/>
+        <problem color="DOURADO" id="8"/>
+        <problem color="VERMELHO" id="9"/>
+      </colors>
+    </colorList>
+    <problem attempts="5" id="1" numberSolved="0" title="ACIDO"/>
+    <problem attempts="70" bestSolutionTime="27" id="2" lastSolutionTime="295" numberSolved="7" title="BOTAS"/>
+    <problem attempts="0" id="3" numberSolved="0" title="CAMPEONATO"/>
+    <problem attempts="0" id="4" numberSolved="0" title="DESVIO"/>
+    <problem attempts="6" bestSolutionTime="111" id="5" lastSolutionTime="111" numberSolved="1" title="ESTACIONAMENTO"/>
+    <problem attempts="3" bestSolutionTime="161" id="6" lastSolutionTime="161" numberSolved="1" title="FOCO"/>
+    <problem attempts="41" bestSolutionTime="16" id="7" lastSolutionTime="179" numberSolved="3" title="GUARDA"/>
+    <problem attempts="8" id="8" numberSolved="0" title="HOMEM"/>
+    <problem attempts="0" id="9" numberSolved="0" title="INCIDENTE"/>
+  </standingsHeader>
+  <teamStanding firstSolved="16" index="0" lastSolved="161" points="335" problemsAttempted="6" rank="1" solved="4" teamAlias="Nunca será (not aliasesd)" teamExternalId="" teamId="8" teamKey="1TEAM8" teamName="Nunca será" teamSiteId="1" totalAttempts="9">
+    <problemSummaryInfo attempts="3" index="1" isPending="false" isSolved="false" points="0" problemId="COPA-8860008252060360436" solutionTime="-1"/>
+    <problemSummaryInfo attempts="1" index="2" isPending="false" isSolved="true" points="27" problemId="BOTAS-2516776009211454227" solutionTime="27"/>
+    <problemSummaryInfo attempts="0" index="3" isPending="false" isSolved="false" points="0" problemId="CAMPEONATO--5155826858213517842" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="4" isPending="false" isSolved="false" points="0" problemId="DESVIO-5010363970116407295" solutionTime="0"/>
+    <problemSummaryInfo attempts="1" index="5" isPending="false" isSolved="true" points="111" problemId="ESTACIONAMENTO-8602215824409260912" solutionTime="111"/>
+    <problemSummaryInfo attempts="2" index="6" isPending="false" isSolved="true" points="181" problemId="FOCO-6651129469182090981" solutionTime="161"/>
+    <problemSummaryInfo attempts="1" index="7" isPending="false" isSolved="true" points="16" problemId="GUARDA--3990130412444239528" solutionTime="16"/>
+    <problemSummaryInfo attempts="1" index="8" isPending="false" isSolved="false" points="0" problemId="HOMEM-3743716719961711677" solutionTime="-1"/>
+    <problemSummaryInfo attempts="0" index="9" isPending="false" isSolved="false" points="0" problemId="INCIDENTE-2398093384111804346" solutionTime="0"/>
+  </teamStanding>
+  <teamStanding firstSolved="109" index="1" lastSolved="191" points="340" problemsAttempted="2" rank="2" solved="2" teamAlias="vai_na.sort() (not aliasesd)" teamExternalId="" teamId="2" teamKey="1TEAM2" teamName="vai_na.sort()" teamSiteId="1" totalAttempts="4">
+    <problemSummaryInfo attempts="0" index="1" isPending="false" isSolved="false" points="0" problemId="COPA-8860008252060360436" solutionTime="0"/>
+    <problemSummaryInfo attempts="2" index="2" isPending="false" isSolved="true" points="211" problemId="BOTAS-2516776009211454227" solutionTime="191"/>
+    <problemSummaryInfo attempts="0" index="3" isPending="false" isSolved="false" points="0" problemId="CAMPEONATO--5155826858213517842" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="4" isPending="false" isSolved="false" points="0" problemId="DESVIO-5010363970116407295" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="5" isPending="false" isSolved="false" points="0" problemId="ESTACIONAMENTO-8602215824409260912" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="6" isPending="false" isSolved="false" points="0" problemId="FOCO-6651129469182090981" solutionTime="0"/>
+    <problemSummaryInfo attempts="2" index="7" isPending="false" isSolved="true" points="129" problemId="GUARDA--3990130412444239528" solutionTime="109"/>
+    <problemSummaryInfo attempts="0" index="8" isPending="false" isSolved="false" points="0" problemId="HOMEM-3743716719961711677" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="9" isPending="false" isSolved="false" points="0" problemId="INCIDENTE-2398093384111804346" solutionTime="0"/>
+  </teamStanding>
+  <teamStanding firstSolved="133" index="2" lastSolved="179" points="492" problemsAttempted="3" rank="3" solved="2" teamAlias="UNIT3DS (not aliasesd)" teamExternalId="" teamId="4" teamKey="1TEAM4" teamName="UNIT3DS" teamSiteId="1" totalAttempts="12">
+    <problemSummaryInfo attempts="0" index="1" isPending="false" isSolved="false" points="0" problemId="COPA-8860008252060360436" solutionTime="0"/>
+    <problemSummaryInfo attempts="5" index="2" isPending="false" isSolved="true" points="213" problemId="BOTAS-2516776009211454227" solutionTime="133"/>
+    <problemSummaryInfo attempts="0" index="3" isPending="false" isSolved="false" points="0" problemId="CAMPEONATO--5155826858213517842" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="4" isPending="false" isSolved="false" points="0" problemId="DESVIO-5010363970116407295" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="5" isPending="false" isSolved="false" points="0" problemId="ESTACIONAMENTO-8602215824409260912" solutionTime="0"/>
+    <problemSummaryInfo attempts="1" index="6" isPending="false" isSolved="false" points="0" problemId="FOCO-6651129469182090981" solutionTime="-1"/>
+    <problemSummaryInfo attempts="6" index="7" isPending="false" isSolved="true" points="279" problemId="GUARDA--3990130412444239528" solutionTime="179"/>
+    <problemSummaryInfo attempts="0" index="8" isPending="false" isSolved="false" points="0" problemId="HOMEM-3743716719961711677" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="9" isPending="false" isSolved="false" points="0" problemId="INCIDENTE-2398093384111804346" solutionTime="0"/>
+  </teamStanding>
+  <teamStanding firstSolved="54" index="3" lastSolved="54" points="54" problemsAttempted="4" rank="4" solved="1" teamAlias="Coffee to Code (not aliasesd)" teamExternalId="" teamId="6" teamKey="1TEAM6" teamName="Coffee to Code" teamSiteId="1" totalAttempts="7">
+    <problemSummaryInfo attempts="0" index="1" isPending="false" isSolved="false" points="0" problemId="COPA-8860008252060360436" solutionTime="0"/>
+    <problemSummaryInfo attempts="1" index="2" isPending="false" isSolved="true" points="54" problemId="BOTAS-2516776009211454227" solutionTime="54"/>
+    <problemSummaryInfo attempts="0" index="3" isPending="false" isSolved="false" points="0" problemId="CAMPEONATO--5155826858213517842" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="4" isPending="false" isSolved="false" points="0" problemId="DESVIO-5010363970116407295" solutionTime="0"/>
+    <problemSummaryInfo attempts="1" index="5" isPending="false" isSolved="false" points="0" problemId="ESTACIONAMENTO-8602215824409260912" solutionTime="-1"/>
+    <problemSummaryInfo attempts="0" index="6" isPending="false" isSolved="false" points="0" problemId="FOCO-6651129469182090981" solutionTime="0"/>
+    <problemSummaryInfo attempts="3" index="7" isPending="false" isSolved="false" points="0" problemId="GUARDA--3990130412444239528" solutionTime="-1"/>
+    <problemSummaryInfo attempts="2" index="8" isPending="false" isSolved="false" points="0" problemId="HOMEM-3743716719961711677" solutionTime="-1"/>
+    <problemSummaryInfo attempts="0" index="9" isPending="false" isSolved="false" points="0" problemId="INCIDENTE-2398093384111804346" solutionTime="0"/>
+  </teamStanding>
+  <teamStanding firstSolved="39" index="4" lastSolved="39" points="79" problemsAttempted="4" rank="5" solved="1" teamAlias="UNIR ++ (not aliasesd)" teamExternalId="" teamId="11" teamKey="1TEAM11" teamName="UNIR ++" teamSiteId="1" totalAttempts="13">
+    <problemSummaryInfo attempts="0" index="1" isPending="false" isSolved="false" points="0" problemId="COPA-8860008252060360436" solutionTime="0"/>
+    <problemSummaryInfo attempts="3" index="2" isPending="false" isSolved="true" points="79" problemId="BOTAS-2516776009211454227" solutionTime="39"/>
+    <problemSummaryInfo attempts="0" index="3" isPending="false" isSolved="false" points="0" problemId="CAMPEONATO--5155826858213517842" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="4" isPending="false" isSolved="false" points="0" problemId="DESVIO-5010363970116407295" solutionTime="0"/>
+    <problemSummaryInfo attempts="1" index="5" isPending="false" isSolved="false" points="0" problemId="ESTACIONAMENTO-8602215824409260912" solutionTime="-1"/>
+    <problemSummaryInfo attempts="0" index="6" isPending="false" isSolved="false" points="0" problemId="FOCO-6651129469182090981" solutionTime="0"/>
+    <problemSummaryInfo attempts="4" index="7" isPending="false" isSolved="false" points="0" problemId="GUARDA--3990130412444239528" solutionTime="-1"/>
+    <problemSummaryInfo attempts="5" index="8" isPending="false" isSolved="false" points="0" problemId="HOMEM-3743716719961711677" solutionTime="-1"/>
+    <problemSummaryInfo attempts="0" index="9" isPending="false" isSolved="false" points="0" problemId="INCIDENTE-2398093384111804346" solutionTime="0"/>
+  </teamStanding>
+  <teamStanding firstSolved="228" index="5" lastSolved="228" points="268" problemsAttempted="2" rank="6" solved="1" teamAlias="Put a Keep are You (not aliasesd)" teamExternalId="" teamId="5" teamKey="1TEAM5" teamName="Put a Keep are You" teamSiteId="1" totalAttempts="8">
+    <problemSummaryInfo attempts="0" index="1" isPending="false" isSolved="false" points="0" problemId="COPA-8860008252060360436" solutionTime="0"/>
+    <problemSummaryInfo attempts="3" index="2" isPending="false" isSolved="true" points="268" problemId="BOTAS-2516776009211454227" solutionTime="228"/>
+    <problemSummaryInfo attempts="0" index="3" isPending="false" isSolved="false" points="0" problemId="CAMPEONATO--5155826858213517842" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="4" isPending="false" isSolved="false" points="0" problemId="DESVIO-5010363970116407295" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="5" isPending="false" isSolved="false" points="0" problemId="ESTACIONAMENTO-8602215824409260912" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="6" isPending="false" isSolved="false" points="0" problemId="FOCO-6651129469182090981" solutionTime="0"/>
+    <problemSummaryInfo attempts="5" index="7" isPending="false" isSolved="false" points="0" problemId="GUARDA--3990130412444239528" solutionTime="-1"/>
+    <problemSummaryInfo attempts="0" index="8" isPending="false" isSolved="false" points="0" problemId="HOMEM-3743716719961711677" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="9" isPending="false" isSolved="false" points="0" problemId="INCIDENTE-2398093384111804346" solutionTime="0"/>
+  </teamStanding>
+  <teamStanding firstSolved="295" index="6" lastSolved="295" points="975" problemsAttempted="3" rank="7" solved="1" teamAlias="UNIRON I (not aliasesd)" teamExternalId="" teamId="3" teamKey="1TEAM3" teamName="UNIRON I" teamSiteId="1" totalAttempts="50">
+    <problemSummaryInfo attempts="0" index="1" isPending="false" isSolved="false" points="0" problemId="COPA-8860008252060360436" solutionTime="0"/>
+    <problemSummaryInfo attempts="35" index="2" isPending="false" isSolved="true" points="975" problemId="BOTAS-2516776009211454227" solutionTime="295"/>
+    <problemSummaryInfo attempts="0" index="3" isPending="false" isSolved="false" points="0" problemId="CAMPEONATO--5155826858213517842" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="4" isPending="false" isSolved="false" points="0" problemId="DESVIO-5010363970116407295" solutionTime="0"/>
+    <problemSummaryInfo attempts="3" index="5" isPending="false" isSolved="false" points="0" problemId="ESTACIONAMENTO-8602215824409260912" solutionTime="-1"/>
+    <problemSummaryInfo attempts="0" index="6" isPending="false" isSolved="false" points="0" problemId="FOCO-6651129469182090981" solutionTime="0"/>
+    <problemSummaryInfo attempts="12" index="7" isPending="false" isSolved="false" points="0" problemId="GUARDA--3990130412444239528" solutionTime="-1"/>
+    <problemSummaryInfo attempts="0" index="8" isPending="false" isSolved="false" points="0" problemId="HOMEM-3743716719961711677" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="9" isPending="false" isSolved="false" points="0" problemId="INCIDENTE-2398093384111804346" solutionTime="0"/>
+  </teamStanding>
+  <teamStanding firstSolved="-1" index="7" lastSolved="0" points="0" problemsAttempted="1" rank="8" solved="0" teamAlias="FPV - Team 1 (not aliasesd)" teamExternalId="" teamId="10" teamKey="1TEAM10" teamName="FPV - Team 1" teamSiteId="1" totalAttempts="4">
+    <problemSummaryInfo attempts="0" index="1" isPending="false" isSolved="false" points="0" problemId="COPA-8860008252060360436" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="2" isPending="false" isSolved="false" points="0" problemId="BOTAS-2516776009211454227" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="3" isPending="false" isSolved="false" points="0" problemId="CAMPEONATO--5155826858213517842" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="4" isPending="false" isSolved="false" points="0" problemId="DESVIO-5010363970116407295" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="5" isPending="false" isSolved="false" points="0" problemId="ESTACIONAMENTO-8602215824409260912" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="6" isPending="false" isSolved="false" points="0" problemId="FOCO-6651129469182090981" solutionTime="0"/>
+    <problemSummaryInfo attempts="4" index="7" isPending="false" isSolved="false" points="0" problemId="GUARDA--3990130412444239528" solutionTime="-1"/>
+    <problemSummaryInfo attempts="0" index="8" isPending="false" isSolved="false" points="0" problemId="HOMEM-3743716719961711677" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="9" isPending="false" isSolved="false" points="0" problemId="INCIDENTE-2398093384111804346" solutionTime="0"/>
+  </teamStanding>
+  <teamStanding firstSolved="-1" index="8" lastSolved="0" points="0" problemsAttempted="1" rank="8" solved="0" teamAlias="FPV - Team 2 (not aliasesd)" teamExternalId="" teamId="1" teamKey="1TEAM1" teamName="FPV - Team 2" teamSiteId="1" totalAttempts="1">
+    <problemSummaryInfo attempts="0" index="1" isPending="false" isSolved="false" points="0" problemId="COPA-8860008252060360436" solutionTime="0"/>
+    <problemSummaryInfo attempts="1" index="2" isPending="false" isSolved="false" points="0" problemId="BOTAS-2516776009211454227" solutionTime="-1"/>
+    <problemSummaryInfo attempts="0" index="3" isPending="false" isSolved="false" points="0" problemId="CAMPEONATO--5155826858213517842" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="4" isPending="false" isSolved="false" points="0" problemId="DESVIO-5010363970116407295" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="5" isPending="false" isSolved="false" points="0" problemId="ESTACIONAMENTO-8602215824409260912" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="6" isPending="false" isSolved="false" points="0" problemId="FOCO-6651129469182090981" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="7" isPending="false" isSolved="false" points="0" problemId="GUARDA--3990130412444239528" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="8" isPending="false" isSolved="false" points="0" problemId="HOMEM-3743716719961711677" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="9" isPending="false" isSolved="false" points="0" problemId="INCIDENTE-2398093384111804346" solutionTime="0"/>
+  </teamStanding>
+  <teamStanding firstSolved="-1" index="9" lastSolved="0" points="0" problemsAttempted="0" rank="8" solved="0" teamAlias="UNIRON II (not aliasesd)" teamExternalId="" teamId="12" teamKey="1TEAM12" teamName="UNIRON II" teamSiteId="1" totalAttempts="0">
+    <problemSummaryInfo attempts="0" index="1" isPending="false" isSolved="false" points="0" problemId="COPA-8860008252060360436" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="2" isPending="false" isSolved="false" points="0" problemId="BOTAS-2516776009211454227" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="3" isPending="false" isSolved="false" points="0" problemId="CAMPEONATO--5155826858213517842" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="4" isPending="false" isSolved="false" points="0" problemId="DESVIO-5010363970116407295" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="5" isPending="false" isSolved="false" points="0" problemId="ESTACIONAMENTO-8602215824409260912" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="6" isPending="false" isSolved="false" points="0" problemId="FOCO-6651129469182090981" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="7" isPending="false" isSolved="false" points="0" problemId="GUARDA--3990130412444239528" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="8" isPending="false" isSolved="false" points="0" problemId="HOMEM-3743716719961711677" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="9" isPending="false" isSolved="false" points="0" problemId="INCIDENTE-2398093384111804346" solutionTime="0"/>
+  </teamStanding>
+  <teamStanding firstSolved="-1" index="10" lastSolved="0" points="0" problemsAttempted="2" rank="8" solved="0" teamAlias="UNIRON III (not aliasesd)" teamExternalId="" teamId="9" teamKey="1TEAM9" teamName="UNIRON III" teamSiteId="1" totalAttempts="18">
+    <problemSummaryInfo attempts="2" index="1" isPending="false" isSolved="false" points="0" problemId="COPA-8860008252060360436" solutionTime="-1"/>
+    <problemSummaryInfo attempts="16" index="2" isPending="false" isSolved="false" points="0" problemId="BOTAS-2516776009211454227" solutionTime="-1"/>
+    <problemSummaryInfo attempts="0" index="3" isPending="false" isSolved="false" points="0" problemId="CAMPEONATO--5155826858213517842" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="4" isPending="false" isSolved="false" points="0" problemId="DESVIO-5010363970116407295" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="5" isPending="false" isSolved="false" points="0" problemId="ESTACIONAMENTO-8602215824409260912" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="6" isPending="false" isSolved="false" points="0" problemId="FOCO-6651129469182090981" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="7" isPending="false" isSolved="false" points="0" problemId="GUARDA--3990130412444239528" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="8" isPending="false" isSolved="false" points="0" problemId="HOMEM-3743716719961711677" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="9" isPending="false" isSolved="false" points="0" problemId="INCIDENTE-2398093384111804346" solutionTime="0"/>
+  </teamStanding>
+  <teamStanding firstSolved="-1" index="11" lastSolved="0" points="0" problemsAttempted="2" rank="8" solved="0" teamAlias="UNIRON IV (not aliasesd)" teamExternalId="" teamId="7" teamKey="1TEAM7" teamName="UNIRON IV" teamSiteId="1" totalAttempts="7">
+    <problemSummaryInfo attempts="0" index="1" isPending="false" isSolved="false" points="0" problemId="COPA-8860008252060360436" solutionTime="0"/>
+    <problemSummaryInfo attempts="3" index="2" isPending="false" isSolved="false" points="0" problemId="BOTAS-2516776009211454227" solutionTime="-1"/>
+    <problemSummaryInfo attempts="0" index="3" isPending="false" isSolved="false" points="0" problemId="CAMPEONATO--5155826858213517842" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="4" isPending="false" isSolved="false" points="0" problemId="DESVIO-5010363970116407295" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="5" isPending="false" isSolved="false" points="0" problemId="ESTACIONAMENTO-8602215824409260912" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="6" isPending="false" isSolved="false" points="0" problemId="FOCO-6651129469182090981" solutionTime="0"/>
+    <problemSummaryInfo attempts="4" index="7" isPending="false" isSolved="false" points="0" problemId="GUARDA--3990130412444239528" solutionTime="-1"/>
+    <problemSummaryInfo attempts="0" index="8" isPending="false" isSolved="false" points="0" problemId="HOMEM-3743716719961711677" solutionTime="0"/>
+    <problemSummaryInfo attempts="0" index="9" isPending="false" isSolved="false" points="0" problemId="INCIDENTE-2398093384111804346" solutionTime="0"/>
+  </teamStanding>
+</contestStandings>
+
+
+ #document DOCUMENT_NODE
+    contestStandings ELEMENT_NODE
+       #text TEXT_NODE
+       standingsHeader ELEMENT_NODE
+          #text TEXT_NODE
+          groupList ELEMENT_NODE
+          #text TEXT_NODE
+          colorList ELEMENT_NODE
+             #text TEXT_NODE
+             colors ELEMENT_NODE
+                #text TEXT_NODE
+                problem ELEMENT_NODE
+                #text TEXT_NODE
+                problem ELEMENT_NODE
+                #text TEXT_NODE
+                problem ELEMENT_NODE
+                #text TEXT_NODE
+                problem ELEMENT_NODE
+                #text TEXT_NODE
+                problem ELEMENT_NODE
+                #text TEXT_NODE
+                problem ELEMENT_NODE
+                #text TEXT_NODE
+                problem ELEMENT_NODE
+                #text TEXT_NODE
+                problem ELEMENT_NODE
+                #text TEXT_NODE
+                problem ELEMENT_NODE
+                #text TEXT_NODE
+             #text TEXT_NODE
+          #text TEXT_NODE
+          problem ELEMENT_NODE
+          #text TEXT_NODE
+          problem ELEMENT_NODE
+          #text TEXT_NODE
+          problem ELEMENT_NODE
+          #text TEXT_NODE
+          problem ELEMENT_NODE
+          #text TEXT_NODE
+          problem ELEMENT_NODE
+          #text TEXT_NODE
+          problem ELEMENT_NODE
+          #text TEXT_NODE
+          problem ELEMENT_NODE
+          #text TEXT_NODE
+          problem ELEMENT_NODE
+          #text TEXT_NODE
+          problem ELEMENT_NODE
+          #text TEXT_NODE
+       #text TEXT_NODE
+       teamStanding ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+       #text TEXT_NODE
+       teamStanding ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+       #text TEXT_NODE
+       teamStanding ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+       #text TEXT_NODE
+       teamStanding ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+       #text TEXT_NODE
+       teamStanding ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+       #text TEXT_NODE
+       teamStanding ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+       #text TEXT_NODE
+       teamStanding ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+       #text TEXT_NODE
+       teamStanding ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+       #text TEXT_NODE
+       teamStanding ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+       #text TEXT_NODE
+       teamStanding ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+       #text TEXT_NODE
+       teamStanding ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+       #text TEXT_NODE
+       teamStanding ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+          problemSummaryInfo ELEMENT_NODE
+          #text TEXT_NODE
+       #text TEXT_NODE
+
+
+end report

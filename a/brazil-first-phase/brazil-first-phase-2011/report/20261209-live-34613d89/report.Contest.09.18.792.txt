@@ -1,0 +1,157 @@
+CSUS Programming Contest System
+Date: Domingo, 18 de Setembro de 2011 22h50min47s AMT
+Version 9.1.6 20100929 (Wednesday, September 29th 2010 03:53 UTC) Java ver 1.6.0_24 build 2136 Windows 7 6.1 (amd64) 
+
+Contest Report
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<contest>
+  <language autofill="true" name="Java"/>
+  <language autofill="true" name="GNU C"/>
+  <language autofill="true" name="GNU C++"/>
+  <language autofill="true" name="C#"/>
+  <problem answerfilename="acido.out" datafilename="acido.in" internalValidatorOption="1" name="ACIDO" useInternalValidator="true"/>
+  <problem answerfilename="botas.out" datafilename="botas.in" internalValidatorOption="1" name="BOTAS" useInternalValidator="true"/>
+  <problem answerfilename="campeonato.out" datafilename="campeonato.in" internalValidatorOption="1" name="CAMPEONATO" useInternalValidator="true"/>
+  <problem answerfilename="desvio.out" datafilename="desvio.in" internalValidatorOption="1" name="DESVIO" useInternalValidator="true"/>
+  <problem answerfilename="estacionamento.out" datafilename="estacionamento.in" internalValidatorOption="1" name="ESTACIONAMENTO" useInternalValidator="true"/>
+  <problem answerfilename="foco.out" datafilename="foco.in" internalValidatorOption="1" name="FOCO" useInternalValidator="true"/>
+  <problem answerfilename="guarda.out" datafilename="guarda.in" internalValidatorOption="1" name="GUARDA" useInternalValidator="true"/>
+  <problem answerfilename="homem.out" datafilename="homem.in" internalValidatorOption="1" name="HOMEM" useInternalValidator="true"/>
+  <problem answerfilename="incidente.out" datafilename="incidente.in" internalValidatorOption="1" name="INCIDENTE" useInternalValidator="true"/>
+  <Run elapsed="9" languageName="C#" number="1" problemName="BOTAS" site="1"/>
+  <Run elapsed="10" languageName="C#" number="2" problemName="BOTAS" site="1"/>
+  <Run elapsed="16" languageName="GNU C++" number="3" problemName="GUARDA" site="1"/>
+  <Run elapsed="22" languageName="GNU C++" number="4" problemName="BOTAS" site="1"/>
+  <Run elapsed="23" languageName="GNU C++" number="5" problemName="BOTAS" site="1"/>
+  <Run elapsed="27" languageName="GNU C++" number="6" problemName="BOTAS" site="1"/>
+  <Run elapsed="29" languageName="C#" number="7" problemName="GUARDA" site="1"/>
+  <Run elapsed="30" languageName="C#" number="8" problemName="BOTAS" site="1"/>
+  <Run elapsed="36" languageName="C#" number="9" problemName="GUARDA" site="1"/>
+  <Run elapsed="39" languageName="GNU C++" number="10" problemName="BOTAS" site="1"/>
+  <Run elapsed="39" languageName="C#" number="11" problemName="BOTAS" site="1"/>
+  <Run elapsed="41" languageName="GNU C" number="12" problemName="GUARDA" site="1"/>
+  <Run elapsed="42" languageName="C#" number="13" problemName="BOTAS" site="1"/>
+  <Run elapsed="49" languageName="C#" number="14" problemName="GUARDA" site="1"/>
+  <Run elapsed="53" languageName="C#" number="15" problemName="BOTAS" site="1"/>
+  <Run elapsed="54" languageName="GNU C" number="16" problemName="BOTAS" site="1"/>
+  <Run elapsed="61" languageName="GNU C++" number="17" problemName="HOMEM" site="1"/>
+  <Run elapsed="66" languageName="GNU C++" number="18" problemName="BOTAS" site="1"/>
+  <Run elapsed="67" languageName="GNU C" number="19" problemName="GUARDA" site="1"/>
+  <Run elapsed="67" languageName="GNU C" number="20" problemName="GUARDA" site="1"/>
+  <Run elapsed="67" languageName="C#" number="21" problemName="ESTACIONAMENTO" site="1"/>
+  <Run elapsed="68" languageName="C#" number="22" problemName="ESTACIONAMENTO" site="1"/>
+  <Run elapsed="69" languageName="C#" number="23" problemName="ESTACIONAMENTO" site="1"/>
+  <Run elapsed="76" languageName="C#" number="24" problemName="BOTAS" site="1"/>
+  <Run elapsed="79" languageName="GNU C" number="25" problemName="GUARDA" site="1"/>
+  <Run elapsed="79" languageName="C#" number="26" problemName="BOTAS" site="1"/>
+  <Run elapsed="79" languageName="GNU C" number="27" problemName="GUARDA" site="1"/>
+  <Run elapsed="80" languageName="C#" number="28" problemName="GUARDA" site="1"/>
+  <Run elapsed="88" languageName="GNU C++" number="29" problemName="ESTACIONAMENTO" site="1"/>
+  <Run elapsed="88" languageName="GNU C++" number="30" problemName="GUARDA" site="1"/>
+  <Run elapsed="90" languageName="C#" number="31" problemName="BOTAS" site="1"/>
+  <Run elapsed="102" languageName="C#" number="32" problemName="BOTAS" site="1"/>
+  <Run elapsed="105" languageName="C#" number="33" problemName="BOTAS" site="1"/>
+  <Run elapsed="109" languageName="GNU C" number="34" problemName="GUARDA" site="1"/>
+  <Run elapsed="110" languageName="C#" number="35" problemName="BOTAS" site="1"/>
+  <Run elapsed="111" languageName="GNU C++" number="36" problemName="ESTACIONAMENTO" site="1"/>
+  <Run elapsed="111" languageName="C#" number="37" problemName="BOTAS" site="1"/>
+  <Run elapsed="114" languageName="C#" number="38" problemName="BOTAS" site="1"/>
+  <Run elapsed="114" languageName="GNU C" number="39" problemName="GUARDA" site="1"/>
+  <Run elapsed="114" languageName="GNU C" number="40" problemName="BOTAS" site="1"/>
+  <Run elapsed="115" languageName="GNU C++" number="41" problemName="BOTAS" site="1"/>
+  <Run elapsed="116" languageName="C#" number="42" problemName="BOTAS" site="1"/>
+  <Run elapsed="122" languageName="GNU C++" number="43" problemName="BOTAS" site="1"/>
+  <Run elapsed="125" languageName="C#" number="44" problemName="BOTAS" site="1"/>
+  <Run elapsed="125" languageName="GNU C" number="45" problemName="BOTAS" site="1"/>
+  <Run elapsed="125" languageName="C#" number="46" problemName="BOTAS" site="1"/>
+  <Run elapsed="133" languageName="GNU C" number="47" problemName="BOTAS" site="1"/>
+  <Run elapsed="133" languageName="C#" number="48" problemName="BOTAS" site="1"/>
+  <Run elapsed="135" languageName="C#" number="49" problemName="BOTAS" site="1"/>
+  <Run elapsed="142" languageName="C#" number="50" problemName="BOTAS" site="1"/>
+  <Run elapsed="148" languageName="GNU C" number="51" problemName="GUARDA" site="1"/>
+  <Run elapsed="150" languageName="GNU C++" number="52" problemName="FOCO" site="1"/>
+  <Run elapsed="150" languageName="GNU C" number="53" problemName="GUARDA" site="1"/>
+  <Run elapsed="152" languageName="C#" number="54" problemName="BOTAS" site="1"/>
+  <Run elapsed="160" languageName="C#" number="55" problemName="BOTAS" site="1"/>
+  <Run elapsed="161" languageName="GNU C++" number="56" problemName="FOCO" site="1"/>
+  <Run elapsed="163" languageName="C#" number="57" problemName="GUARDA" site="1"/>
+  <Run elapsed="171" languageName="C#" number="58" problemName="BOTAS" site="1"/>
+  <Run elapsed="173" languageName="C#" number="59" problemName="BOTAS" site="1"/>
+  <Run elapsed="176" languageName="GNU C++" number="60" problemName="GUARDA" site="1"/>
+  <Run elapsed="179" languageName="GNU C" number="61" problemName="GUARDA" site="1"/>
+  <Run elapsed="182" languageName="GNU C++" number="62" problemName="HOMEM" site="1"/>
+  <Run elapsed="183" languageName="C#" number="63" problemName="BOTAS" site="1"/>
+  <Run elapsed="183" languageName="GNU C" number="64" problemName="HOMEM" site="1"/>
+  <Run elapsed="184" languageName="C#" number="65" problemName="BOTAS" site="1"/>
+  <Run elapsed="186" languageName="GNU C" number="66" problemName="HOMEM" site="1"/>
+  <Run elapsed="191" languageName="GNU C++" number="67" problemName="BOTAS" site="1"/>
+  <Run elapsed="191" languageName="GNU C++" number="68" problemName="HOMEM" site="1"/>
+  <Run elapsed="195" languageName="C#" number="69" problemName="BOTAS" site="1"/>
+  <Run elapsed="198" languageName="GNU C++" number="70" problemName="GUARDA" site="1"/>
+  <Run elapsed="201" languageName="C#" number="71" problemName="ACIDO" site="1"/>
+  <Run elapsed="207" languageName="C#" number="72" problemName="BOTAS" site="1"/>
+  <Run elapsed="207" languageName="GNU C++" number="73" problemName="HOMEM" site="1"/>
+  <Run elapsed="209" languageName="C#" number="74" problemName="BOTAS" site="1"/>
+  <Run elapsed="219" languageName="C#" number="75" problemName="BOTAS" site="1"/>
+  <Run elapsed="220" languageName="C#" number="76" problemName="BOTAS" site="1"/>
+  <Run elapsed="224" languageName="Java" number="77" problemName="GUARDA" site="1"/>
+  <Run elapsed="227" languageName="GNU C++" number="78" problemName="HOMEM" site="1"/>
+  <Run elapsed="228" languageName="C#" number="79" problemName="BOTAS" site="1"/>
+  <Run elapsed="229" languageName="C#" number="80" problemName="BOTAS" site="1"/>
+  <Run elapsed="231" languageName="C#" number="81" problemName="BOTAS" site="1"/>
+  <Run elapsed="234" languageName="Java" number="82" problemName="GUARDA" site="1"/>
+  <Run elapsed="236" languageName="C#" number="83" problemName="GUARDA" site="1"/>
+  <Run elapsed="237" languageName="C#" number="84" problemName="GUARDA" site="1"/>
+  <Run elapsed="239" languageName="C#" number="85" problemName="GUARDA" site="1"/>
+  <Run elapsed="240" languageName="C#" number="86" problemName="GUARDA" site="1"/>
+  <Run elapsed="241" languageName="C#" number="87" problemName="GUARDA" site="1"/>
+  <Run elapsed="243" languageName="C#" number="88" problemName="GUARDA" site="1"/>
+  <Run elapsed="246" languageName="GNU C" number="89" problemName="ESTACIONAMENTO" site="1"/>
+  <Run elapsed="250" languageName="Java" number="90" problemName="GUARDA" site="1"/>
+  <Run elapsed="255" languageName="GNU C" number="91" problemName="GUARDA" site="1"/>
+  <Run elapsed="256" languageName="C#" number="92" problemName="ACIDO" site="1"/>
+  <Run elapsed="262" languageName="GNU C++" number="93" problemName="BOTAS" site="1"/>
+  <Run elapsed="263" languageName="GNU C++" number="94" problemName="HOMEM" site="1"/>
+  <Run elapsed="263" languageName="GNU C++" number="95" problemName="BOTAS" site="1"/>
+  <Run elapsed="266" languageName="GNU C++" number="96" problemName="ACIDO" site="1"/>
+  <Run elapsed="266" languageName="GNU C++" number="97" problemName="ACIDO" site="1"/>
+  <Run elapsed="269" languageName="GNU C++" number="98" problemName="BOTAS" site="1"/>
+  <Run elapsed="271" languageName="GNU C++" number="99" problemName="BOTAS" site="1"/>
+  <Run elapsed="271" languageName="C#" number="100" problemName="GUARDA" site="1"/>
+  <Run elapsed="271" languageName="GNU C++" number="101" problemName="ACIDO" site="1"/>
+  <Run elapsed="271" languageName="C#" number="102" problemName="GUARDA" site="1"/>
+  <Run elapsed="272" languageName="GNU C++" number="103" problemName="BOTAS" site="1"/>
+  <Run elapsed="272" languageName="C#" number="104" problemName="GUARDA" site="1"/>
+  <Run elapsed="274" languageName="C#" number="105" problemName="BOTAS" site="1"/>
+  <Run elapsed="279" languageName="C#" number="106" problemName="BOTAS" site="1"/>
+  <Run elapsed="283" languageName="C#" number="107" problemName="BOTAS" site="1"/>
+  <Run elapsed="284" languageName="C#" number="108" problemName="BOTAS" site="1"/>
+  <Run elapsed="284" languageName="C#" number="109" problemName="BOTAS" site="1"/>
+  <Run elapsed="285" languageName="C#" number="110" problemName="GUARDA" site="1"/>
+  <Run elapsed="286" languageName="C#" number="111" problemName="BOTAS" site="1"/>
+  <Run elapsed="286" languageName="C#" number="112" problemName="BOTAS" site="1"/>
+  <Run elapsed="286" languageName="C#" number="113" problemName="BOTAS" site="1"/>
+  <Run elapsed="287" languageName="C#" number="114" problemName="BOTAS" site="1"/>
+  <Run elapsed="287" languageName="C#" number="115" problemName="BOTAS" site="1"/>
+  <Run elapsed="287" languageName="Java" number="116" problemName="GUARDA" site="1"/>
+  <Run elapsed="288" languageName="C#" number="117" problemName="BOTAS" site="1"/>
+  <Run elapsed="289" languageName="C#" number="118" problemName="BOTAS" site="1"/>
+  <Run elapsed="291" languageName="C#" number="119" problemName="GUARDA" site="1"/>
+  <Run elapsed="291" languageName="C#" number="120" problemName="GUARDA" site="1"/>
+  <Run elapsed="293" languageName="GNU C++" number="121" problemName="GUARDA" site="1"/>
+  <Run elapsed="294" languageName="C#" number="122" problemName="BOTAS" site="1"/>
+  <Run elapsed="295" languageName="C#" number="123" problemName="BOTAS" site="1"/>
+  <Run elapsed="295" languageName="C#" number="124" problemName="GUARDA" site="1"/>
+  <Run elapsed="295" languageName="Java" number="125" problemName="BOTAS" site="1"/>
+  <Run elapsed="296" languageName="C#" number="126" problemName="BOTAS" site="1"/>
+  <Run elapsed="296" languageName="C#" number="127" problemName="GUARDA" site="1"/>
+  <Run elapsed="296" languageName="GNU C" number="128" problemName="FOCO" site="1"/>
+  <Run elapsed="296" languageName="C#" number="129" problemName="GUARDA" site="1"/>
+  <Run elapsed="297" languageName="C#" number="130" problemName="BOTAS" site="1"/>
+  <Run elapsed="297" languageName="C#" number="131" problemName="GUARDA" site="1"/>
+  <Run elapsed="298" languageName="C#" number="132" problemName="BOTAS" site="1"/>
+  <Run elapsed="299" languageName="C#" number="133" problemName="BOTAS" site="1"/>
+</contest>
+
+
+end report

@@ -1,0 +1,19 @@
+                                                                     
+                                                                     
+                                                                     
+                                             
+time 1 = You_are_Really_Dumb! - Centro Universitário Módulo
+time 2 = Detla - Centro Universitário Módulo
+time 3 = Equipe Nico - Centro Universitário Módulo
+time 4 = Equiperdida - Centro Universitário Módulo
+time 5 = Jedi - Centro Universitário Módulo
+time 6 = Terror Gang - Centro Universitário Módulo
+time 7 = Freak for Ballons - Universidade Federal de São Paulo
+time 8 = Java Lee - Universidade Federal de São Paulo
+time 9 = null C i - Universidade Federal de São Paulo
+time 10 = Na minha máquina rodou - Universidade Salesianas
+time 11 = Terminei, só falta testar - Universidade Salesianas
+time 12 = The Masters - Universidade Salesianas
+time 13 = Testemunha de Java - Faculdades Tecnológicas de São José dos Campos
+time 14 = Alto T4 - Faculdades Tecnológicas de São José dos Campos
+time 15 = Três Mosqueteiras e um perdido - Faculdades Tecnológicas de São José dos Campos

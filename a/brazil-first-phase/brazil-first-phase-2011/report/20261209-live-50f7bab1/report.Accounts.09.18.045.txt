@@ -1,0 +1,124 @@
+CSUS Programming Contest System
+Date: Domingo, 18 de Setembro de 2011 22h53min6s AMT
+Version 9.1.6 20100929 (Wednesday, September 29th 2010 03:53 UTC) Java ver 1.6.0_24 build 2136 Windows 7 6.1 (amd64) 
+
+Accounts Report
+
+Site #   unkno    all  serve  admin   team  judge  score  spect  execu  other  total
+Site 1      -      -      -      1     12      3      1      -      -      -     17
+
+-- Accounts --
+
+Accounts ALL there are 17
+   Site 1 administrator1  id=ADMINISTRATOR1 @ site 1--8709563181586760815
+                      'administrator1' password 'administrator1' LOGIN 
+                      alias '' group ''
+   Site 1 team1           id=TEAM1 @ site 1-4421147996759639572
+                      'FPV - Team 2' password 'team1' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team2           id=TEAM2 @ site 1-5192737577103301525
+                      'vai_na.sort()' password 'team2' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team3           id=TEAM3 @ site 1-3567225614893043110
+                      'UNIRON I' password 'team3' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team4           id=TEAM4 @ site 1-4262335076829827836
+                      'UNIT3DS' password 'team4' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team5           id=TEAM5 @ site 1-4218787881641663303
+                      'Put a Keep are You' password 'team5' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team6           id=TEAM6 @ site 1--1244978168219471766
+                      'Coffee to Code' password 'team6' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team7           id=TEAM7 @ site 1--8205419817491308470
+                      'UNIRON IV' password 'team7' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team8           id=TEAM8 @ site 1--8398899574777761816
+                      'Nunca será' password 'team8' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team9           id=TEAM9 @ site 1--5764413044558746703
+                      'UNIRON III' password 'team9' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team10          id=TEAM10 @ site 1--7516439181816665836
+                      'FPV - Team 1' password 'team10' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team11          id=TEAM11 @ site 1--7862336785426002603
+                      'UNIR ++' password 'team11' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team12          id=TEAM12 @ site 1--8228533858802782815
+                      'UNIRON II' password 'team12' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 judge1          id=JUDGE1 @ site 1--8688963137187863321
+                      'judge1' password 'judge1' LOGIN 
+                      alias '' group ''
+   Site 1 judge2          id=JUDGE2 @ site 1-4233643925793654717
+                      'judge2' password 'judge2' LOGIN 
+                      alias '' group ''
+   Site 1 judge3          id=JUDGE3 @ site 1--5592002949404693439
+                      'judge3' password 'judge3' LOGIN 
+                      alias '' group ''
+   Site 1 scoreboard1     id=SCOREBOARD1 @ site 1--6829361451310971674
+                      'scoreboard1' password 'scoreboard1' LOGIN 
+                      alias '' group ''
+
+Accounts ADMINISTRATOR there are 1
+   Site 1 administrator1  id=ADMINISTRATOR1 @ site 1--8709563181586760815
+                      'administrator1' password 'administrator1' LOGIN 
+                      alias '' group ''
+
+Accounts TEAM there are 12
+   Site 1 team1           id=TEAM1 @ site 1-4421147996759639572
+                      'FPV - Team 2' password 'team1' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team2           id=TEAM2 @ site 1-5192737577103301525
+                      'vai_na.sort()' password 'team2' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team3           id=TEAM3 @ site 1-3567225614893043110
+                      'UNIRON I' password 'team3' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team4           id=TEAM4 @ site 1-4262335076829827836
+                      'UNIT3DS' password 'team4' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team5           id=TEAM5 @ site 1-4218787881641663303
+                      'Put a Keep are You' password 'team5' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team6           id=TEAM6 @ site 1--1244978168219471766
+                      'Coffee to Code' password 'team6' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team7           id=TEAM7 @ site 1--8205419817491308470
+                      'UNIRON IV' password 'team7' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team8           id=TEAM8 @ site 1--8398899574777761816
+                      'Nunca será' password 'team8' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team9           id=TEAM9 @ site 1--5764413044558746703
+                      'UNIRON III' password 'team9' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team10          id=TEAM10 @ site 1--7516439181816665836
+                      'FPV - Team 1' password 'team10' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team11          id=TEAM11 @ site 1--7862336785426002603
+                      'UNIR ++' password 'team11' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+   Site 1 team12          id=TEAM12 @ site 1--8228533858802782815
+                      'UNIRON II' password 'team12' LOGIN DISPLAY_ON_SCOREBOARD 
+                      alias '' group ''
+
+Accounts JUDGE there are 3
+   Site 1 judge1          id=JUDGE1 @ site 1--8688963137187863321
+                      'judge1' password 'judge1' LOGIN 
+                      alias '' group ''
+   Site 1 judge2          id=JUDGE2 @ site 1-4233643925793654717
+                      'judge2' password 'judge2' LOGIN 
+                      alias '' group ''
+   Site 1 judge3          id=JUDGE3 @ site 1--5592002949404693439
+                      'judge3' password 'judge3' LOGIN 
+                      alias '' group ''
+
+Accounts SCOREBOARD there are 1
+   Site 1 scoreboard1     id=SCOREBOARD1 @ site 1--6829361451310971674
+                      'scoreboard1' password 'scoreboard1' LOGIN 
+                      alias '' group ''
+
+end report

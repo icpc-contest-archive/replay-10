@@ -1,0 +1,10 @@
+
+# 	User 	Name 	A  	B  	C  	D  	E  	F  	G  	H  	I   	J  	K   	Total
+1 	CoderZ 	CoderZ	Red:1/42 	Gray:1/152 	  	  	  	Purple:1/197 	  	 3/- 	  	Black:1/91 	   	4 (482)
+2 	Dividir 	Dividir na Forca Bruta	Red:3/199 	Gray:4/294 	  	  	  	Purple:1/213 	  	  	  	Black:1/181 	   	4 (987)
+3 	mangrovers 	mangrovers	Red:1/89 	 4/- 	  	  	 3/- 	Purple:1/279 	  	  	  	Black:1/41 	   	3 (409)
+4 	Include 	Include	Red:1/56 	  	  	  	 4/- 	  	 1/- 	  	  	Black:1/204 	   	2 (260)
+5 	Watt 	Watt	Red:3/104 	  	  	  	 4/- 	  	  	  	  	Black:1/143 	 1/- 	2 (287)
+6 	MOV 	MOV++	Red:2/113 	  	  	  	 1/- 	  	  	 2/- 	  	Black:3/207 	   	2 (380)
+7 	POG 	POG++	  	  	  	  	  	  	  	  	  	Black:1/180 	   	1 (180)
+

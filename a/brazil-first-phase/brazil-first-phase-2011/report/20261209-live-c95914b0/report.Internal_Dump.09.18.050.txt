@@ -1,0 +1,301 @@
+CSUS Programming Contest System
+Date: Domingo, 18 de Setembro de 2011 22h52min10s AMT
+Version 9.1.6 20100929 (Wednesday, September 29th 2010 03:53 UTC) Java ver 1.6.0_24 build 2136 Windows 7 6.1 (amd64) 
+Build 2136
+
+Contest is STOPPED elapsed = 5:08:57 remaining = -0:08:57 length = 5:00:00
+
+* Client Id = ADMINISTRATOR1 @ site 1 administrator1
+
+-- 1 sites --
+Site 1 localhost:50002 'Site 1'  password='site1' id=Site 1-5298017842473717596
+
+-- 1 Contest Times --
+  *   Site 1 STOPPED 5:08:57 -0:08:57 5:00:00
+         past end true, halt at end false, offset 4, id=Contest Time Site 1-4334795824439203929 site 0
+
+-- Contest Information --
+  Title : 'Maratona de Programação - Sede Porto Velho/RO - Faculdade Porto Velho.'
+  URL   : 'null'
+
+  Include Preliminary Judgements in Scoring Algorithm : No
+  Send Notifications for Preliminary Judgements       : Yes
+  Send Additional Run Status Information              : No
+
+  Judges' Default Answer: 'No response, read problem statement'
+  Judges see: LOGIN_NAME_ONLY
+
+ General Problem: General--3148324430312540903
+
+-- 9 problems --
+  'ACIDO' id=COPA-8860008252060360436
+  'BOTAS' id=BOTAS-2516776009211454227
+  'CAMPEONATO' id=CAMPEONATO--5155826858213517842
+  'DESVIO' id=DESVIO-5010363970116407295
+  'ESTACIONAMENTO' id=ESTACIONAMENTO-8602215824409260912
+  'FOCO' id=FOCO-6651129469182090981
+  'GUARDA' id=GUARDA--3990130412444239528
+  'HOMEM' id=HOMEM-3743716719961711677
+  'INCIDENTE' id=INCIDENTE-2398093384111804346
+
+-- 4 languages --
+  'Java' id=Java--6809560860040524595
+  'GNU C' id=GNU C--2752891565076823952
+  'GNU C++' id=GNU C++-1724555103278677441
+  'C#' id=C#--1798787087655579539
+
+-- 8 Judgements --
+  'Yes' id=Yes--1736444406078506434
+  'No - Compilation Error' id=No - Compilation Error-2295209699130935929
+  'No - Run-time Error' id=No - Run-time Error-3578509319190502922
+  'No - Time-limit Exceeded' id=No - Time-limit Exceeded--4729937635217125508
+  'No - Wrong Answer' id=No - Wrong Answer--6776752565528765311
+  'No - Excessive Output' id=No - Excessive Output-4874917791534415120
+  'No - Output Format Error' id=No - Output Format Error-5254531520903150690
+  'No - Other - Contact Staff' id=No - Other - Contact Staff-1180925403586519354
+
+-- Accounts --  (filtered) 
+Accounts UNKNOWN there are 0
+Accounts ALL there are 17
+   Site 1 administrator1  id=ADMINISTRATOR1 @ site 1--8709563181586760815
+   Site 1 team1           id=TEAM1 @ site 1-4421147996759639572
+   Site 1 team2           id=TEAM2 @ site 1-5192737577103301525
+   Site 1 team3           id=TEAM3 @ site 1-3567225614893043110
+   Site 1 team4           id=TEAM4 @ site 1-4262335076829827836
+   Site 1 team5           id=TEAM5 @ site 1-4218787881641663303
+   Site 1 team6           id=TEAM6 @ site 1--1244978168219471766
+   Site 1 team7           id=TEAM7 @ site 1--8205419817491308470
+   Site 1 team8           id=TEAM8 @ site 1--8398899574777761816
+   Site 1 team9           id=TEAM9 @ site 1--5764413044558746703
+   Site 1 team10          id=TEAM10 @ site 1--7516439181816665836
+   Site 1 team11          id=TEAM11 @ site 1--7862336785426002603
+   Site 1 team12          id=TEAM12 @ site 1--8228533858802782815
+   Site 1 judge1          id=JUDGE1 @ site 1--8688963137187863321
+   Site 1 judge2          id=JUDGE2 @ site 1-4233643925793654717
+   Site 1 judge3          id=JUDGE3 @ site 1--5592002949404693439
+   Site 1 scoreboard1     id=SCOREBOARD1 @ site 1--6829361451310971674
+Accounts SERVER there are 0
+Accounts ADMINISTRATOR there are 1
+   Site 1 administrator1  id=ADMINISTRATOR1 @ site 1--8709563181586760815
+Accounts TEAM there are 12
+   Site 1 team1           id=TEAM1 @ site 1-4421147996759639572
+   Site 1 team2           id=TEAM2 @ site 1-5192737577103301525
+   Site 1 team3           id=TEAM3 @ site 1-3567225614893043110
+   Site 1 team4           id=TEAM4 @ site 1-4262335076829827836
+   Site 1 team5           id=TEAM5 @ site 1-4218787881641663303
+   Site 1 team6           id=TEAM6 @ site 1--1244978168219471766
+   Site 1 team7           id=TEAM7 @ site 1--8205419817491308470
+   Site 1 team8           id=TEAM8 @ site 1--8398899574777761816
+   Site 1 team9           id=TEAM9 @ site 1--5764413044558746703
+   Site 1 team10          id=TEAM10 @ site 1--7516439181816665836
+   Site 1 team11          id=TEAM11 @ site 1--7862336785426002603
+   Site 1 team12          id=TEAM12 @ site 1--8228533858802782815
+Accounts JUDGE there are 3
+   Site 1 judge1          id=JUDGE1 @ site 1--8688963137187863321
+   Site 1 judge2          id=JUDGE2 @ site 1-4233643925793654717
+   Site 1 judge3          id=JUDGE3 @ site 1--5592002949404693439
+Accounts SCOREBOARD there are 1
+   Site 1 scoreboard1     id=SCOREBOARD1 @ site 1--6829361451310971674
+Accounts SPECTATOR there are 0
+Accounts EXECUTOR there are 0
+Accounts OTHER there are 0
+
+There are 17
+   Site 1 administrator1  id=ADMINISTRATOR1 @ site 1--8709563181586760815
+   Site 1 team1           id=TEAM1 @ site 1-4421147996759639572
+   Site 1 team2           id=TEAM2 @ site 1-5192737577103301525
+   Site 1 team3           id=TEAM3 @ site 1-3567225614893043110
+   Site 1 team4           id=TEAM4 @ site 1-4262335076829827836
+   Site 1 team5           id=TEAM5 @ site 1-4218787881641663303
+   Site 1 team6           id=TEAM6 @ site 1--1244978168219471766
+   Site 1 team7           id=TEAM7 @ site 1--8205419817491308470
+   Site 1 team8           id=TEAM8 @ site 1--8398899574777761816
+   Site 1 team9           id=TEAM9 @ site 1--5764413044558746703
+   Site 1 team10          id=TEAM10 @ site 1--7516439181816665836
+   Site 1 team11          id=TEAM11 @ site 1--7862336785426002603
+   Site 1 team12          id=TEAM12 @ site 1--8228533858802782815
+   Site 1 judge1          id=JUDGE1 @ site 1--8688963137187863321
+   Site 1 judge2          id=JUDGE2 @ site 1-4233643925793654717
+   Site 1 judge3          id=JUDGE3 @ site 1--5592002949404693439
+   Site 1 scoreboard1     id=SCOREBOARD1 @ site 1--6829361451310971674
+
+-- 133 runs -- (filtered) 
+  Run 1 JUDGED from TEAM3 @ site 1 id Run-3597989222563509663
+  Run 2 JUDGED from TEAM3 @ site 1 id Run-2561997717838407836
+  Run 3 JUDGED from TEAM8 @ site 1 id Run--5533083415452599298
+  Run 4 JUDGED from TEAM11 @ site 1 id Run--1256572468993358777
+  Run 5 JUDGED from TEAM11 @ site 1 id Run-7338807981559667482
+  Run 6 JUDGED from TEAM8 @ site 1 id Run-4561679300475710477
+  Run 7 JUDGED from TEAM3 @ site 1 id Run-2361115954290170266
+  Run 8 JUDGED from TEAM3 @ site 1 id Run-8927885191708765229
+  Run 9 JUDGED from TEAM3 @ site 1 id Run--5533655115590775886
+  Run 10 JUDGED from TEAM11 @ site 1 id Run-1746359219089383830
+  Run 11 JUDGED from TEAM3 @ site 1 id Run--4978025946427726383
+  Run 12 JUDGED from TEAM2 @ site 1 id Run--5553103889871095585
+  Run 13 JUDGED from TEAM3 @ site 1 id Run--6014028127765389690
+  Run 14 JUDGED from TEAM5 @ site 1 id Run--6703973620062134986
+  Run 15 JUDGED from TEAM9 @ site 1 id Run--3829009647240570919
+  Run 16 JUDGED from TEAM6 @ site 1 id Run-6338399434811948577
+  Run 17 JUDGED from TEAM8 @ site 1 id Run-2830282937277687110
+  Run 18 JUDGED from TEAM2 @ site 1 id Run-2337230198441385606
+  Run 19 JUDGED from TEAM4 @ site 1 id Run--4873333980561248776
+  Run 20 JUDGED from TEAM6 @ site 1 id Run--1398925895972865202
+  Run 21 JUDGED from TEAM3 @ site 1 id Run--599584828387428229
+  Run 22 JUDGED from TEAM3 @ site 1 id Run-5887959816053891881
+  Run 23 JUDGED from TEAM3 @ site 1 id Run-2793530333259162470
+  Run 24 JUDGED from TEAM9 @ site 1 id Run--8212977045850146951
+  Run 25 JUDGED from TEAM4 @ site 1 id Run--7673565059610355767
+  Run 26 JUDGED from TEAM3 @ site 1 id Run-5111974922265274370
+  Run 27 JUDGED from TEAM4 @ site 1 id Run-7411778048825213694
+  Run 28 JUDGED from TEAM5 @ site 1 id Run-1626763151168611185
+  Run 29 JUDGED from TEAM11 @ site 1 id Run-3669318976098578252
+  Run 30 JUDGED from TEAM11 @ site 1 id Run-1997672442627284595
+  Run 31 JUDGED from TEAM9 @ site 1 id Run-7137536802759803905
+  Run 32 JUDGED from TEAM3 @ site 1 id Run-2175424739780133529
+  Run 33 JUDGED from TEAM3 @ site 1 id Run--6861492017678430575
+  Run 34 JUDGED from TEAM2 @ site 1 id Run-5135443014944154534
+  Run 35 JUDGED from TEAM3 @ site 1 id Run-251997595786932901
+  Run 36 JUDGED from TEAM8 @ site 1 id Run--3187837361637273906
+  Run 37 JUDGED from TEAM3 @ site 1 id Run-3947193042720876839
+  Run 38 JUDGED from TEAM3 @ site 1 id Run--5784579361823074124
+  Run 39 JUDGED from TEAM4 @ site 1 id Run-713498143480837502
+  Run 40 JUDGED from TEAM4 @ site 1 id Run-873175885853512069
+  Run 41 JUDGED from TEAM4 @ site 1 id Run--5466349730385562534
+  Run 42 JUDGED from TEAM3 @ site 1 id Run-2266150570819475569
+  Run 43 JUDGED from TEAM4 @ site 1 id Run-2024175610063712636
+  Run 44 JUDGED from TEAM3 @ site 1 id Run-5440957622301997104
+  Run 45 JUDGED from TEAM4 @ site 1 id Run--3379109235894248045
+  Run 46 JUDGED from TEAM3 @ site 1 id Run-1483228279612511410
+  Run 47 JUDGED from TEAM4 @ site 1 id Run--4405853171848408413
+  Run 48 JUDGED from TEAM3 @ site 1 id Run--5556563699512300466
+  Run 49 JUDGED from TEAM3 @ site 1 id Run-2964824549101049447
+  Run 50 JUDGED from TEAM3 @ site 1 id Run-9075347112102656213
+  Run 51 JUDGED from TEAM6 @ site 1 id Run-1068793722964944602
+  Run 52 JUDGED from TEAM8 @ site 1 id Run-7172845695808162284
+  Run 53 JUDGED from TEAM4 @ site 1 id Run-3256256163768311604
+  Run 54 JUDGED from TEAM3 @ site 1 id Run--6413782058533259889
+  Run 55 JUDGED from TEAM3 @ site 1 id Run-6424581741520155560
+  Run 56 JUDGED from TEAM8 @ site 1 id Run-5828573820493337536
+  Run 57 JUDGED from TEAM3 @ site 1 id Run-8188025092298495332
+  Run 58 JUDGED from TEAM3 @ site 1 id Run--5194940611430745890
+  Run 59 JUDGED from TEAM3 @ site 1 id Run-144869958338637260
+  Run 60 JUDGED from TEAM11 @ site 1 id Run--8870566799324680266
+  Run 61 JUDGED from TEAM4 @ site 1 id Run--8707314172633243651
+  Run 62 JUDGED from TEAM11 @ site 1 id Run--3999457246209168502
+  Run 63 JUDGED from TEAM3 @ site 1 id Run--3615902335139018692
+  Run 64 JUDGED from TEAM6 @ site 1 id Run--410548608138975296
+  Run 65 JUDGED from TEAM7 @ site 1 id Run--1246112791515615204
+  Run 66 JUDGED from TEAM6 @ site 1 id Run--126730254040708362
+  Run 67 JUDGED from TEAM2 @ site 1 id Run--7545408541249299194
+  Run 68 JUDGED from TEAM11 @ site 1 id Run-1378195636887814353
+  Run 69 JUDGED from TEAM7 @ site 1 id Run--4988663570792940175
+  Run 70 JUDGED from TEAM11 @ site 1 id Run-2315274394085869804
+  Run 71 JUDGED from TEAM9 @ site 1 id Run-8478848571084678282
+  Run 72 JUDGED from TEAM5 @ site 1 id Run--6643965699036444764
+  Run 73 JUDGED from TEAM11 @ site 1 id Run--3415138574508114371
+  Run 74 JUDGED from TEAM7 @ site 1 id Run--8085611497556225220
+  Run 75 JUDGED from TEAM3 @ site 1 id Run--4074950252190725711
+  Run 76 JUDGED from TEAM5 @ site 1 id Run-3336461426313580789
+  Run 77 JUDGED from TEAM10 @ site 1 id Run--7290955536608559451
+  Run 78 JUDGED from TEAM11 @ site 1 id Run-4412669737311001863
+  Run 79 JUDGED from TEAM5 @ site 1 id Run--1041700219974260718
+  Run 80 JUDGED from TEAM3 @ site 1 id Run--233052541798198149
+  Run 81 JUDGED from TEAM3 @ site 1 id Run-2059017359191292119
+  Run 82 JUDGED from TEAM10 @ site 1 id Run--4988925344661714910
+  Run 83 JUDGED from TEAM3 @ site 1 id Run--1704535202372966147
+  Run 84 JUDGED from TEAM3 @ site 1 id Run--8062483187061659566
+  Run 85 JUDGED from TEAM3 @ site 1 id Run--5092343595682262000
+  Run 86 JUDGED from TEAM3 @ site 1 id Run-505910920098222074
+  Run 87 JUDGED from TEAM3 @ site 1 id Run--6661775352992773026
+  Run 88 JUDGED from TEAM5 @ site 1 id Run-3758346772701679151
+  Run 89 JUDGED from TEAM6 @ site 1 id Run--7381248632512233401
+  Run 90 JUDGED from TEAM10 @ site 1 id Run--3385546675830320935
+  Run 91 JUDGED from TEAM6 @ site 1 id Run-1476805773296784047
+  Run 92 JUDGED from TEAM9 @ site 1 id Run--8565759433919107076
+  Run 93 JUDGED from TEAM3 @ site 1 id Run--3330303252130417547
+  Run 94 JUDGED from TEAM11 @ site 1 id Run-4118065516479353189
+  Run 95 JUDGED from TEAM3 @ site 1 id Run--4845235296550445354
+  Run 96 JUDGED from TEAM8 @ site 1 id Run--4267433348288752498
+  Run 97 JUDGED from TEAM8 @ site 1 id Run-2284762484680054212
+  Run 98 JUDGED from TEAM3 @ site 1 id Run--8289681329044590932
+  Run 99 JUDGED from TEAM3 @ site 1 id Run--7938652342996094270
+  Run 100 JUDGED from TEAM5 @ site 1 id Run--3514974443824907146
+  Run 101 JUDGED from TEAM8 @ site 1 id Run--8752436055929324848
+  Run 102 JUDGED from TEAM7 @ site 1 id Run--8454347505270052394
+  Run 103 JUDGED from TEAM3 @ site 1 id Run--6990602198191528489
+  Run 104 JUDGED from TEAM7 @ site 1 id Run--4630990606493545996
+  Run 105 JUDGED from TEAM9 @ site 1 id Run--4391752466190063815
+  Run 106 JUDGED from TEAM3 @ site 1 id Run-2683781748246228095
+  Run 107 JUDGED from TEAM3 @ site 1 id Run--6213050262412010977
+  Run 108 JUDGED from TEAM3 @ site 1 id Run--6703462866861112512
+  Run 109 JUDGED from TEAM9 @ site 1 id Run-3388229533814794430
+  Run 110 JUDGED from TEAM5 @ site 1 id Run-3400468046265343830
+  Run 111 JUDGED from TEAM9 @ site 1 id Run-5038131626871867997
+  Run 112 JUDGED from TEAM3 @ site 1 id Run-7189561701622638546
+  Run 113 JUDGED from TEAM9 @ site 1 id Run-2481050353797794180
+  Run 114 JUDGED from TEAM9 @ site 1 id Run-9165502249236725389
+  Run 115 JUDGED from TEAM9 @ site 1 id Run--1313023983643892130
+  Run 116 JUDGED from TEAM10 @ site 1 id Run-8063786764377777878
+  Run 117 JUDGED from TEAM9 @ site 1 id Run--1762782430654808554
+  Run 118 JUDGED from TEAM9 @ site 1 id Run--63384420480628506
+  Run 119 JUDGED from TEAM7 @ site 1 id Run--3244483810574414
+  Run 120 JUDGED from TEAM7 @ site 1 id Run-8961281970431112112
+  Run 121 JUDGED from TEAM11 @ site 1 id Run-4603431545994271792
+  Run 122 JUDGED from TEAM9 @ site 1 id Run-6734245071623848746
+  Run 123 JUDGED from TEAM3 @ site 1 id Run-1431287296685672416
+  Run 124 JUDGED from TEAM3 @ site 1 id Run--5655916006808914857
+  Run 125 JUDGED from TEAM1 @ site 1 id Run--4942910388789554272
+  Run 126 JUDGED from TEAM9 @ site 1 id Run--6794749745869569002
+  Run 127 JUDGED from TEAM3 @ site 1 id Run--3063895881057411928
+  Run 128 JUDGED from TEAM4 @ site 1 id Run--4119693797384812549
+  Run 129 JUDGED from TEAM3 @ site 1 id Run--5855007827979889957
+  Run 130 JUDGED from TEAM9 @ site 1 id Run--1078664206359045311
+  Run 131 JUDGED from TEAM3 @ site 1 id Run-1680240881257801208
+  Run 132 JUDGED from TEAM9 @ site 1 id Run--7005298064789561670
+  Run 133 JUDGED from TEAM9 @ site 1 id Run-4565934191917594186
+
+-- 6 clarifications --  (filtered) 
+  Clarification 1 ANSWERED from TEAM3 @ site 1 at 14 id=Clarification-4151493205376216593
+  Clarification 2 ANSWERED from JUDGE1 @ site 1 at 55 id=Clarification--4846910263501953221
+  Clarification 3 ANSWERED from TEAM6 @ site 1 at 102 id=Clarification-612771950679174842
+  Clarification 4 ANSWERED from JUDGE1 @ site 1 at 134 id=Clarification-7276953369101976950
+  Clarification 5 ANSWERED from TEAM3 @ site 1 at 145 id=Clarification-1332547778344685922
+  Clarification 6 ANSWERED from TEAM10 @ site 1 at 192 id=Clarification--6973121735483737002
+
+-- Logins -- 
+Logged in ADMINISTRATOR
+   ADMINISTRATOR1 @ site 1 on FauxSite1ADMINISTRATOR1 @ site 1-7456844965895258189
+
+-- 1 Connections --
+  Socket[addr=/127.0.0.1,port=49257,localport=50002]--1466590810353231032
+
+-- Client Settings --
+    For: ADMINISTRATOR1 @ site 1
+      LoginDate = Fri Sep 16 19:46:36 BRT 2011
+    For: TEAM1 @ site 1
+      LoginDate = Fri Sep 16 19:47:12 BRT 2011
+    For: TEAM2 @ site 1
+      LoginDate = Sat Sep 17 13:19:03 BRT 2011
+    For: TEAM3 @ site 1
+      LoginDate = Sat Sep 17 13:15:51 BRT 2011
+    For: TEAM6 @ site 1
+      LoginDate = Sat Sep 17 13:19:23 BRT 2011
+    For: TEAM7 @ site 1
+      LoginDate = Sat Sep 17 13:15:50 BRT 2011
+    For: TEAM9 @ site 1
+      LoginDate = Sat Sep 17 13:22:38 BRT 2011
+    For: TEAM11 @ site 1
+      LoginDate = Sat Sep 17 13:18:55 BRT 2011
+    For: TEAM12 @ site 1
+      LoginDate = Sat Sep 17 13:26:31 BRT 2011
+    For: JUDGE1 @ site 1
+      LoginDate = Fri Sep 16 20:56:39 BRT 2011
+    For: JUDGE2 @ site 1
+      LoginDate = Fri Sep 16 20:56:07 BRT 2011
+    For: JUDGE3 @ site 1
+    For: SCOREBOARD1 @ site 1
+      LoginDate = Sat Sep 17 13:05:07 BRT 2011
+
+-- Notification Settings --
+
+end report

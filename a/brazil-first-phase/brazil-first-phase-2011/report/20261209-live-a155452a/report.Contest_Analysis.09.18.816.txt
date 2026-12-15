@@ -1,0 +1,23 @@
+CSUS Programming Contest System
+Date: Domingo, 18 de Setembro de 2011 22h51min18s AMT
+Version 9.1.6 20100929 (Wednesday, September 29th 2010 03:53 UTC) Java ver 1.6.0_24 build 2136 Windows 7 6.1 (amd64) 
+
+Contest Analysis Report
+
+Contest Title: Maratona de Programação - Sede Porto Velho/RO - Faculdade Porto Velho.
+
+1 sites.
+ 1 Site 1           133 runs ( 0 unjudged,  0 deleted)   6 clars, 2 to All ( 0 unanswered,  0 deleted)
+   Total            133 runs ( 0 unjudged,  0 deleted)   6 clars, 2 to All ( 0 unanswered,  0 deleted)
+
+There are NO unanswered clars
+There are NO unjudged runs
+
+Runs after first Yes 
+There are NO 'Yes' judgements after earlier Yes judgements
+There are NO 'No' judgements after earlier Yes judgements
+
+Runs submitted by Teams not shown on scoreboard/standings
+
+
+end report
