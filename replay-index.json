@@ -1,11 +1,12 @@
 {
- "generated": "2026-12-15T01:27:25+00:00",
+ "generated": "2026-12-16T21:45:44+00:00",
  "shard": 10,
  "shards": {
   "1": "replay",
   "10": "replay-10",
   "2": "replay-2",
   "3": "replay-3",
+  "11": "replay-11",
   "4": "replay-4"
  },
  "pages": [
@@ -4491,6 +4492,26 @@
   },
   {
    "contest": "brazil-first-phase-2013",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/brazil-first-phase/brazil-first-phase-2013/problemset/20261209-live-4e8c146a/instrucoes_prova.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2013/primeira-fase/prim-fase2013/instrucoes_prova.pdf",
+   "fetched": "2026-12-08T17:35:20+00:00",
+   "sha256_source": "42f2dd5a81fc958decbbd1fd0efe2ebab4fa4be34b762a5dc0e8847e2b5f0957"
+  },
+  {
+   "contest": "brazil-first-phase-2013",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/brazil-first-phase/brazil-first-phase-2013/problemset/20261209-live-d5007c59/instrucoes_aquecimento.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2013/primeira-fase/prim-fase2013/instrucoes_aquecimento.pdf",
+   "fetched": "2026-12-08T17:35:19+00:00",
+   "sha256_source": "033fc1a02ba3b7b12c3f2a9c6b239187c494dac7cbef8c9fc1a73e3126a2424c"
+  },
+  {
+   "contest": "brazil-first-phase-2013",
    "artifact": "rankings",
    "shard": 10,
    "repo": "replay-10",
@@ -4888,6 +4909,26 @@
    "url": "https://icpc.global/regionals/finder/South-America-Brazil-First-Phase-2015/standings",
    "fetched": "2026-04-26",
    "sha256_source": "f019c98a2a11bd936e4786208cb144495f97d924109d0824ffbe87f9be52ef0a"
+  },
+  {
+   "contest": "brazil-first-phase-2015",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/brazil-first-phase/brazil-first-phase-2015/problemset/20261209-live-75ac0244/info_aquecimento.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2015/primeira-fase/info_aquecimento.pdf",
+   "fetched": "2026-12-08T17:35:25+00:00",
+   "sha256_source": "3aa2badb27e8ed868d2f088edde2c01481b2c01b08800e57f866245e4171ce65"
+  },
+  {
+   "contest": "brazil-first-phase-2015",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/brazil-first-phase/brazil-first-phase-2015/problemset/20261209-live-ce9d7971/info_maratona.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2015/primeira-fase/info_maratona.pdf",
+   "fetched": "2026-12-08T17:35:25+00:00",
+   "sha256_source": "11026a6d8a123666e2ddfcd55a94d55c612550bc2f66621ab77ac815d2642772"
   },
   {
    "contest": "brazil-first-phase-2015",
@@ -5582,6 +5623,26 @@
   },
   {
    "contest": "brazil-first-phase-2016",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/brazil-first-phase/brazil-first-phase-2016/problemset/20261209-live-2197c63f/info_aquecimento.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2016/primeira-fase/info_aquecimento.pdf",
+   "fetched": "2026-12-08T17:35:29+00:00",
+   "sha256_source": "6e2c48ccd99451dfcb31d75330da807acfe1f02c371866efdaa7f0cece2a1cee"
+  },
+  {
+   "contest": "brazil-first-phase-2016",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/brazil-first-phase/brazil-first-phase-2016/problemset/20261209-live-78f2bc28/info_maratona.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2016/primeira-fase/info_maratona.pdf",
+   "fetched": "2026-12-08T17:35:31+00:00",
+   "sha256_source": "0674fcede1ae21b667e00203848648ddfbab1a47e44d77acd784acd73367c494"
+  },
+  {
+   "contest": "brazil-first-phase-2016",
    "artifact": "rankings",
    "shard": 10,
    "repo": "replay-10",
@@ -6160,6 +6221,26 @@
    "url": "https://icpc.global/regionals/finder/South-America-Brazil-First-Phase-2017/standings",
    "fetched": "2026-04-26",
    "sha256_source": "06f6f82ca6c35e6e9157b8650ed82b72b6c6d452114df4bcad28acc87ddeee3e"
+  },
+  {
+   "contest": "brazil-first-phase-2017",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/brazil-first-phase/brazil-first-phase-2017/problemset/20261208-live-2326da22/info_aquecimento.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2017/prim-fase17/info_aquecimento.pdf",
+   "fetched": "2026-12-08T13:15:13+00:00",
+   "sha256_source": "686031276c21b30ad739f5335bfb4e612353d0762a0835a76f45b9b24b2e108a"
+  },
+  {
+   "contest": "brazil-first-phase-2017",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/brazil-first-phase/brazil-first-phase-2017/problemset/20261208-live-45d4e44c/info_contest.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2017/prim-fase17/info_contest.pdf",
+   "fetched": "2026-12-08T13:16:20+00:00",
+   "sha256_source": "e799aa77260c5be9e273c7338dc16318905056240c8769fcc78552a0138ac53e"
   },
   {
    "contest": "brazil-first-phase-2017",
@@ -7097,6 +7178,26 @@
   },
   {
    "contest": "brazil-2016",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/brazil/brazil-2016/problemset/20261209-live-1994361a/info_sheet_warmup.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2016/resultados/info_sheet_warmup.pdf",
+   "fetched": "2026-12-09T04:57:12+00:00",
+   "sha256_source": "2aa1a7d68a4f5006a3d046027c29bf6c44996f9052df519ff3e2d3515810162b"
+  },
+  {
+   "contest": "brazil-2016",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/brazil/brazil-2016/problemset/20261209-live-900bf4dd/info_sheet_contest.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2016/resultados/info_sheet_contest.pdf",
+   "fetched": "2026-12-09T04:57:11+00:00",
+   "sha256_source": "f48f4585e123b28d93e3ab57417bf7031ee0f27ed24f52a150ad6e767d8f6890"
+  },
+  {
+   "contest": "brazil-2016",
    "artifact": "rankings",
    "shard": 10,
    "repo": "replay-10",
@@ -7137,6 +7238,36 @@
   },
   {
    "contest": "brazil-2017",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/brazil/brazil-2017/problemset/20261209-live-38956ad2/warmup_times.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2017/resultados/warmup_times.pdf",
+   "fetched": "2026-12-09T04:57:21+00:00",
+   "sha256_source": "485d3c3ffb706c8b1327cc22b02f7bce497c40fb2ce09d91a866cfc8e8ab5b05"
+  },
+  {
+   "contest": "brazil-2017",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/brazil/brazil-2017/problemset/20261209-live-3e8a0977/info_sheet.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2017/resultados/info_sheet.pdf",
+   "fetched": "2026-12-09T04:57:18+00:00",
+   "sha256_source": "79f57561ddaf7b4114bb2047e4dfc27d72f192b98f5b418b19bba5575d58b66f"
+  },
+  {
+   "contest": "brazil-2017",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/brazil/brazil-2017/problemset/20261209-live-bfff8753/contest_times.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2017/resultados/contest_times.pdf",
+   "fetched": "2026-12-09T04:57:17+00:00",
+   "sha256_source": "cb06b257d2fa2f81fdbf546c39ee572e39b7141e2c64490d5fd11358b3d8290a"
+  },
+  {
+   "contest": "brazil-2017",
    "artifact": "report",
    "shard": 10,
    "repo": "replay-10",
@@ -7164,6 +7295,36 @@
    "url": "https://icpc.global/regionals/finder/South-America-Brazil-2018/standings",
    "fetched": "2026-04-26",
    "sha256_source": "69a9fb0008b691f4affa5a9706e6974d427627564c378210da3be4d52594747d"
+  },
+  {
+   "contest": "brazil-2018",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/brazil/brazil-2018/problemset/20261209-live-0dae90fe/contest_times.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2018/resultados18/contest_times.pdf",
+   "fetched": "2026-12-08T17:36:22+00:00",
+   "sha256_source": "a36dd88eb2d7e0af18833ac0c3c6f9afa5966dce20f75947bc7f74967c188830"
+  },
+  {
+   "contest": "brazil-2018",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/brazil/brazil-2018/problemset/20261209-live-2575e3cc/info_sheet.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2018/resultados18/info_sheet.pdf",
+   "fetched": "2026-12-08T17:36:23+00:00",
+   "sha256_source": "d26ee5da11684d748dff6a137f5847cc567b19e0e7a98269040b0196d68b6c17"
+  },
+  {
+   "contest": "brazil-2018",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/brazil/brazil-2018/problemset/20261209-live-d847c244/warmup_times.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2018/resultados18/warmup_times.pdf",
+   "fetched": "2026-12-08T17:36:25+00:00",
+   "sha256_source": "efb78a404eb83fd57cfcdda1c182e3dcdc167afad55b860c63418563f1c241a9"
   },
   {
    "contest": "brazil-2018",
@@ -7254,6 +7415,27 @@
    "url": "http://bcpc.eu/XXIV/?page=classification",
    "fetched": "2026-04-15T07:37:14Z",
    "sha256_source": "ad3838fcb5c7c05ce2e2879daaca96fba77c5216cc314bd6fed152dcdaae692f"
+  },
+  {
+   "contest": "bulgaria-2012",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/bulgaria/bulgaria-2012/report/20240331-wayback-f837862d/programa.pdf",
+   "url": "http://bcpc.eu/XXIV/files/programa.pdf",
+   "fetched": "2026-12-12T16:44:55+00:00",
+   "sha256_source": "1380990f098c7de9a1b340bade6b7e06aa855f201649b109adbb4f014902b769"
+  },
+  {
+   "contest": "bulgaria-2012",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/bulgaria/bulgaria-2012/report/20261212-live-eae9c335/programa.pdf",
+   "url": "http://bcpc.eu/XXIV/files/programa.pdf",
+   "fetched": "2026-12-12T16:44:37+00:00",
+   "sha256_source": "1380990f098c7de9a1b340bade6b7e06aa855f201649b109adbb4f014902b769",
+   "at": "a/bulgaria/bulgaria-2012/report/20240331-wayback-f837862d/programa.pdf"
   },
   {
    "contest": "bulgaria-2012",
@@ -7427,6 +7609,16 @@
    "sha256_source": "9cfc413d138de1d0aad8831a7e0522690c02cc6c7ee3b196b19b0df14e723528"
   },
   {
+   "contest": "caribbean-local-2014",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/caribbean-local/caribbean-local-2014/web/20150507-wayback-dddcb479/page.html",
+   "url": "http://coj.uci.cu/contest/contestview.xhtml?cid=1330",
+   "fetched": "2026-12-15T02:01:48+00:00",
+   "sha256_source": "2c7030b9d9337a1e493ebaf731ecfceaf90a984b984dca0172162be7c0ab53e1"
+  },
+  {
    "contest": "caribbean-local-2015",
    "artifact": "scoreboard",
    "shard": 10,
@@ -7435,6 +7627,16 @@
    "url": "http://coj.uci.cu/contest/cscoreboard.xhtml?cid=1405",
    "fetched": "2026-12-11T23:33:31+00:00",
    "sha256_source": "f6cfde5f0e08ffa7ba88936bbf0f2a737ad9ca915d095263ca8573aa96b2e72e"
+  },
+  {
+   "contest": "caribbean-local-2015",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/caribbean-local/caribbean-local-2015/web/20151019-wayback-678c59da/page.html",
+   "url": "http://coj.uci.cu/contest/contestview.xhtml?cid=1405",
+   "fetched": "2026-12-15T02:01:55+00:00",
+   "sha256_source": "855adeab27111cf18ebed2d3be8983ad31d3a438b96af3a73733e97c1d212bce"
   },
   {
    "contest": "caribbean-local-2016",
@@ -7458,6 +7660,26 @@
    "at": "a/caribbean-local/caribbean-local-2016/report/20230521-wayback-2f978ad9/ICPC-Intro-web.pdf"
   },
   {
+   "contest": "caribbean-local-2016",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/caribbean-local/caribbean-local-2016/scoreboard/20170925-wayback-2d9abf0f/page.html",
+   "url": "http://coj.uci.cu/contest/cscoreboard.xhtml?cid=1495&ungroup&refresh=false",
+   "fetched": "2026-12-15T01:57:45+00:00",
+   "sha256_source": "d38bcbb5a254a99a2cbe4da388de8604b74d2b1ab39a083956312a5c672077a6"
+  },
+  {
+   "contest": "caribbean-local-2016",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/caribbean-local/caribbean-local-2016/web/20180512-wayback-1eaa1d9c/page.html",
+   "url": "http://coj-forum.uci.cu/viewforum.php?f=38",
+   "fetched": "2026-12-15T02:02:52+00:00",
+   "sha256_source": "b5355f6654721d6c15991247e3c399b20f22ab89453b63992a130b64dd6a71f9"
+  },
+  {
    "contest": "caribbean-local-2017",
    "artifact": "scoreboard",
    "shard": 10,
@@ -7468,6 +7690,16 @@
    "sha256_source": "4ceae10d62686e06c58ad48b3179736ba364315c82890a0635eb5ddbbf7c8c39"
   },
   {
+   "contest": "caribbean-local-2017",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/caribbean-local/caribbean-local-2017/web/20180512-wayback-9ae6c616/page.html",
+   "url": "https://coj-forum.uci.cu/viewforum.php?f=75",
+   "fetched": "2026-12-15T02:02:55+00:00",
+   "sha256_source": "4331843b256412f66f78345daa76dc50da17152edbd6394b70c7404afbff5384"
+  },
+  {
    "contest": "caribbean-local-2018",
    "artifact": "scoreboard",
    "shard": 10,
@@ -7476,6 +7708,16 @@
    "url": "http://coj.uci.cu/contest/cscoreboard.xhtml?cid=1628",
    "fetched": "2026-12-11T23:34:16+00:00",
    "sha256_source": "24049e15b04d98d383fa604ed42e77ae4ddb848012c3cf8cc29eb857b82be76d"
+  },
+  {
+   "contest": "caribbean-local-2018",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/caribbean-local/caribbean-local-2018/web/20181103-wayback-714b022c/page.html",
+   "url": "https://coj-forum.uci.cu/viewforum.php?f=96",
+   "fetched": "2026-12-15T02:03:06+00:00",
+   "sha256_source": "0b55920ef83c8d47dcedb5e706754c37e8b69baeba3db0bab7cb0e9f9e69f828"
   },
   {
    "contest": "caribbean-national-2011",
@@ -7918,6 +8160,16 @@
    "sha256_source": "a12d97eb0ed0480e6e3c40d98df86e34629e628ff284822656453cc7064a6c8e"
   },
   {
+   "contest": "caribbean-2014",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/caribbean/caribbean-2014/web/20150710-wayback-be57b463/page.html",
+   "url": "https://finalcaribe.wordpress.com/",
+   "fetched": "2026-12-15T02:11:42+00:00",
+   "sha256_source": "ecf94a707bcc1c117c7afe477ac72267e011fb776c4bfbc7c524097e80f7432e"
+  },
+  {
    "contest": "caribbean-2015",
    "artifact": "standings",
    "shard": 10,
@@ -8208,6 +8460,16 @@
    "sha256_source": "ad55e74e5ed4167bc54e523ea0e547ed466fc3b2f699a0dc29eb4f0273cbed79"
   },
   {
+   "contest": "central-america-2018",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/central-america/central-america-2018/web/20181012-wayback-f529282d/page.html",
+   "url": "http://icpc2018.udg.mx/",
+   "fetched": "2026-12-15T02:06:34+00:00",
+   "sha256_source": "fb70dda8f070bce7b6a74a9d085b765ac23e4cf56132ebf54640e56ad491dae7"
+  },
+  {
    "contest": "central-russia-2010",
    "artifact": "scoreboard",
    "shard": 10,
@@ -8426,6 +8688,26 @@
    "url": "https://icpc.global/regionals/finder/Central-Subregional-2013/standings",
    "fetched": "2026-04-26",
    "sha256_source": "254f9479170c770f0dbe2dd7ef31aab324fb9f9f1f76b7e5f16e4fb2ebde2ad0"
+  },
+  {
+   "contest": "central-russia-2012",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/central-russia/central-russia-2012/web/20161029-wayback-f6ee2b2f/2012.html",
+   "url": "https://neerc.ifmo.ru/archive/2012.html",
+   "fetched": "2026-12-14T19:58:04+00:00",
+   "sha256_source": "a9d9ee90aeb2b6617d1ed2c7dee68fa62599b77f83baa6d8bde3d7768c642d07"
+  },
+  {
+   "contest": "central-russia-2012",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/central-russia/central-russia-2012/web/20261214-live-b1e6727a/2012.html",
+   "url": "https://neerc.ifmo.ru/archive/2012.html",
+   "fetched": "2026-12-14T19:57:47+00:00",
+   "sha256_source": "6c3fa38400c91fad2e98b40f7d0c42097fafa97d07d99b074f85fcee16938234"
   },
   {
    "contest": "central-russia-2013",
@@ -8829,6 +9111,26 @@
   },
   {
    "contest": "cerc-2011",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/cerc/cerc-2011/report/20111117-wayback-6ccd00d4/submits.html",
+   "url": "https://contest.felk.cvut.cz/11cerc/submits.html",
+   "fetched": "2026-12-10T02:31:09+00:00",
+   "sha256_source": "b2d1f7c6c9622cff92f2f6c8a14f549236205006cffc28b09905cec7f02094d5"
+  },
+  {
+   "contest": "cerc-2011",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/cerc/cerc-2011/report/20261210-live-388976cc/submits.html",
+   "url": "https://contest.felk.cvut.cz/11cerc/submits.html",
+   "fetched": "2026-12-10T02:29:07+00:00",
+   "sha256_source": "d071912cc7415de5004850e42842d170d12bf48dd8ab4422697c4320d77691a7"
+  },
+  {
+   "contest": "cerc-2011",
    "artifact": "standings",
    "shard": 10,
    "repo": "replay-10",
@@ -9037,6 +9339,16 @@
    "url": "http://cerc.tcs.uj.edu.pl/ranking",
    "fetched": "2026-04-15T08:24:16Z",
    "sha256_source": "9b34156738606be43311cfac3002168c9f0b43467af67b2f16c12ec3abcea2b4"
+  },
+  {
+   "contest": "cerc-2014",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/cerc/cerc-2014/report/20261210-live-955b80f2/report.html",
+   "url": "https://cerc.tcs.uj.edu.pl/2014/report.html",
+   "fetched": "2026-12-10T02:31:57+00:00",
+   "sha256_source": "f3d6d7b07b07b797436ffef5200933b4c7b82e7907efd4e2cf2aa32a260b1bbe"
   },
   {
    "contest": "cerc-2014",
@@ -9317,6 +9629,26 @@
    "url": "https://contest.felk.cvut.cz/18cerc/rank.html",
    "fetched": "2026-04-15T07:37:50Z",
    "sha256_source": "b6112abe3109b5353c466939d8dec0cbdc236def3e0968cda4ff6c0ae415d48a"
+  },
+  {
+   "contest": "cerc-2018",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/cerc/cerc-2018/report/20210920-wayback-483e1e14/submits.html",
+   "url": "https://contest.felk.cvut.cz/18cerc/submits.html",
+   "fetched": "2026-12-10T02:31:15+00:00",
+   "sha256_source": "1fd6b6c0706b2784e90548e787407612f75635b426a8e1ec39ecd0c4b6b3567b"
+  },
+  {
+   "contest": "cerc-2018",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/cerc/cerc-2018/report/20261210-live-541409fa/submits.html",
+   "url": "https://contest.felk.cvut.cz/18cerc/submits.html",
+   "fetched": "2026-12-10T02:29:11+00:00",
+   "sha256_source": "f08514b7859d8f3cc53c9117727b07c3b96613edd8b1cbf83b9742ff3f8e1414"
   },
   {
    "contest": "cerc-2018",
@@ -9909,6 +10241,16 @@
    "sha256_source": "ff524604444ca602ffa3727a7f61bdb0bc28302e280c2532991c108ac429af8a"
   },
   {
+   "contest": "colombia-maraton-2013",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/colombia-maraton/colombia-maraton-2013/web/20261215-live-55afd74d/page.html",
+   "url": "https://www.utadeo.edu.co/es/noticia/concursos/ingenieria-de-sistemas/83/maraton-nacional-de-programacion-acis-redis-2013",
+   "fetched": "2026-12-15T16:44:35+00:00",
+   "sha256_source": "5392ab2ffc781269cab79f116825b09bc66f279bd12020448d5b625497e8c691"
+  },
+  {
    "contest": "colombia-maraton-2014",
    "artifact": "standings",
    "shard": 10,
@@ -10402,6 +10744,26 @@
   },
   {
    "contest": "ctuo-2010",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ctuo/ctuo-2010/report/20101107-wayback-b9dd5c0c/index.html",
+   "url": "https://contest.felk.cvut.cz/10prg/submits/index.html",
+   "fetched": "2026-12-10T02:31:24+00:00",
+   "sha256_source": "c176f35000db96e0e4796300864ac85df6ce14e79eaf25052e16ccf1c7e57d34"
+  },
+  {
+   "contest": "ctuo-2010",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ctuo/ctuo-2010/report/20261210-live-94855def/index.html",
+   "url": "https://contest.felk.cvut.cz/10prg/submits/index.html",
+   "fetched": "2026-12-10T02:31:15+00:00",
+   "sha256_source": "7ab9462b8fdfd014c96c99347e3d15dbe46df72cb1d67f1394f0ce7c184ff7d0"
+  },
+  {
+   "contest": "ctuo-2010",
    "artifact": "standings",
    "shard": 10,
    "repo": "replay-10",
@@ -10439,6 +10801,26 @@
    "url": "http://contest.felk.cvut.cz/11prg/rank.html",
    "fetched": "2026-04-15T07:37:09Z",
    "sha256_source": "28218fb219741eef8a5b6fa4d5e1f614e9fc27cd483467599abb4af3495a6846"
+  },
+  {
+   "contest": "ctuo-2011",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ctuo/ctuo-2011/report/20120722-wayback-2036e97f/submits.html",
+   "url": "https://contest.felk.cvut.cz/11prg/submits.html",
+   "fetched": "2026-12-10T02:31:27+00:00",
+   "sha256_source": "0293b93bdcc921984d62465bc1c4e07f906d610fb5b090ce1caa8d4297e46033"
+  },
+  {
+   "contest": "ctuo-2011",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ctuo/ctuo-2011/report/20261210-live-bea766c3/submits.html",
+   "url": "https://contest.felk.cvut.cz/11prg/submits.html",
+   "fetched": "2026-12-10T02:31:18+00:00",
+   "sha256_source": "5eb0ff6327ab6890fab611480cdd5df98dc7fe8e913ec1f7da459e557a80192e"
   },
   {
    "contest": "ctuo-2011",
@@ -10583,6 +10965,26 @@
   },
   {
    "contest": "ctuo-2013",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ctuo/ctuo-2013/report/20140323-wayback-f32f6d89/submits.html",
+   "url": "https://contest.felk.cvut.cz/13prg/submits.html",
+   "fetched": "2026-12-10T02:31:32+00:00",
+   "sha256_source": "07db051423566735e7b0ee23e12504bd8f6014df4fc7b300bba8b5bbdf30b62f"
+  },
+  {
+   "contest": "ctuo-2013",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ctuo/ctuo-2013/report/20261210-live-dafdcdbd/submits.html",
+   "url": "https://contest.felk.cvut.cz/13prg/submits.html",
+   "fetched": "2026-12-10T02:31:21+00:00",
+   "sha256_source": "a4dda0ce310c7f12bd179d2751dc3f4d4ce6c7b38a5614e1e897cf2e287fccb8"
+  },
+  {
+   "contest": "ctuo-2013",
    "artifact": "scoreboard",
    "shard": 10,
    "repo": "replay-10",
@@ -10630,6 +11032,26 @@
    "url": "https://icpc.global/regionals/finder/CTU-Open-2014/standings",
    "fetched": "2026-04-26",
    "sha256_source": "9268407c5ce0334d2a20a14195f5e84811d0158ed5418aeb99328e295d22f6d2"
+  },
+  {
+   "contest": "ctuo-2014",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ctuo/ctuo-2014/report/20160818-wayback-4eea1f22/submits.html",
+   "url": "https://contest.felk.cvut.cz/14prg/submits.html",
+   "fetched": "2026-12-10T02:31:34+00:00",
+   "sha256_source": "e37df87e2a1a6a4a9796fa52478dae39f5953d62be68b7b2cfda46065f255088"
+  },
+  {
+   "contest": "ctuo-2014",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ctuo/ctuo-2014/report/20261210-live-17bc8c46/submits.html",
+   "url": "https://contest.felk.cvut.cz/14prg/submits.html",
+   "fetched": "2026-12-10T02:31:23+00:00",
+   "sha256_source": "6b220c3af244fd4f6ade69fe75de6d81a73093736a9df0fbc658b2901a1c032a"
   },
   {
    "contest": "ctuo-2014",
@@ -10693,6 +11115,26 @@
   },
   {
    "contest": "ctuo-2015",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ctuo/ctuo-2015/report/20160818-wayback-22b3408c/submits.html",
+   "url": "https://contest.felk.cvut.cz/15prg/submits.html",
+   "fetched": "2026-12-10T02:31:36+00:00",
+   "sha256_source": "096fbaf497dae46ca41a64273cd08d8dca98ff5ef8e911c8481a1630eb9abb54"
+  },
+  {
+   "contest": "ctuo-2015",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ctuo/ctuo-2015/report/20261210-live-d9dae6ef/submits.html",
+   "url": "https://contest.felk.cvut.cz/15prg/submits.html",
+   "fetched": "2026-12-10T02:31:27+00:00",
+   "sha256_source": "1171404d933c21019f0a9e5df220ac5a9d2ff9ad0bcc8a7196659f445575ef5b"
+  },
+  {
+   "contest": "ctuo-2015",
    "artifact": "scoreboard",
    "shard": 10,
    "repo": "replay-10",
@@ -10750,6 +11192,26 @@
    "url": "http://contest.felk.cvut.cz/16prg/rank.html",
    "fetched": "2026-04-15T07:37:39Z",
    "sha256_source": "6f7beb2c8501998fd25df87c3da251ec83afd22b2e7e06d258f09384c55baf43"
+  },
+  {
+   "contest": "ctuo-2016",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ctuo/ctuo-2016/report/20170401-wayback-4dcd79b9/submits.html",
+   "url": "https://contest.felk.cvut.cz/16prg/submits.html",
+   "fetched": "2026-12-10T02:31:39+00:00",
+   "sha256_source": "89a9544aff55b6e72ec4dadc8c9ba2f529db8cc4b832bf0e1e80886cbcff343d"
+  },
+  {
+   "contest": "ctuo-2016",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ctuo/ctuo-2016/report/20261210-live-dcadc2c4/submits.html",
+   "url": "https://contest.felk.cvut.cz/16prg/submits.html",
+   "fetched": "2026-12-10T02:31:30+00:00",
+   "sha256_source": "a24061e86beccf02f2f983820adbd222f97b9164d43bc7177977eca8b3405774"
   },
   {
    "contest": "ctuo-2016",
@@ -10813,6 +11275,26 @@
   },
   {
    "contest": "ctuo-2017",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ctuo/ctuo-2017/report/20171106-wayback-4f016f07/submits.html",
+   "url": "https://contest.felk.cvut.cz/17prg/submits.html",
+   "fetched": "2026-12-10T02:31:43+00:00",
+   "sha256_source": "4ad8458f23ec2fafe4e79fc6457cf4a7649103141d1397d9f4e37aeb712967ad"
+  },
+  {
+   "contest": "ctuo-2017",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ctuo/ctuo-2017/report/20261210-live-c783c6ac/submits.html",
+   "url": "https://contest.felk.cvut.cz/17prg/submits.html",
+   "fetched": "2026-12-10T02:31:34+00:00",
+   "sha256_source": "486bc4c5a7e4fdb88154d8558c45da936d5b4a4859ef8c3f8686a95e80ca16fc"
+  },
+  {
+   "contest": "ctuo-2017",
    "artifact": "scoreboard",
    "shard": 10,
    "repo": "replay-10",
@@ -10870,6 +11352,26 @@
    "url": "https://contest.felk.cvut.cz/18prg/rank.html",
    "fetched": "2026-04-15T07:37:49Z",
    "sha256_source": "b3edd0b40f617ccd2ad57d6f3a5be3c831e5db2046e3f94383e804c82fcbe7e8"
+  },
+  {
+   "contest": "ctuo-2018",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ctuo/ctuo-2018/report/20190822-wayback-0610cd9b/submits.html",
+   "url": "https://contest.felk.cvut.cz/18prg/submits.html",
+   "fetched": "2026-12-10T02:31:45+00:00",
+   "sha256_source": "2dd47f032bc474957da940e5887548eae82187546fb28925cf24520144c18fda"
+  },
+  {
+   "contest": "ctuo-2018",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ctuo/ctuo-2018/report/20261210-live-05a49143/submits.html",
+   "url": "https://contest.felk.cvut.cz/18prg/submits.html",
+   "fetched": "2026-12-10T02:31:36+00:00",
+   "sha256_source": "1228a606b4928fb7979e73549db6e9ff49fc07fe55e63420ca1115bdd47999f2"
   },
   {
    "contest": "ctuo-2018",
@@ -14956,10 +15458,31 @@
    "artifact": "standings",
    "shard": 10,
    "repo": "replay-10",
+   "path": "a/gran-premio-mexico/gran-premio-mexico-2016/standings/20240422-wayback-2a477d58/concentrado_gp2016_20161004.pdf",
+   "url": "http://acm.iteso.mx/share/concentrado_gp2016_20161004.pdf",
+   "fetched": "2026-12-12T16:53:36+00:00",
+   "sha256_source": "fc03c1d397a615114719b4195caac87e8403d8d12ed5c45aaa010fcb04b4b1c5"
+  },
+  {
+   "contest": "gran-premio-mexico-2016",
+   "artifact": "standings",
+   "shard": 10,
+   "repo": "replay-10",
    "path": "a/gran-premio-mexico/gran-premio-mexico-2016/standings/20261020-live-5f0cc8f1/page.html",
    "url": "https://eventos.iteso.mx/acm/primera-fase-gran-premio-de-mexico-centroamerica/standing-a-la-fecha-del-gran-premio-2016/",
    "fetched": "2026-10-21T03:59:07+00:00",
    "sha256_source": "eb144bd9e4592e17803ebdcbecf7832a9dc98e33bdb8d8202c317a7372b15152"
+  },
+  {
+   "contest": "gran-premio-mexico-2016",
+   "artifact": "standings",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/gran-premio-mexico/gran-premio-mexico-2016/standings/20261212-live-55f5db19/concentrado_gp2016_20161004.pdf",
+   "url": "http://acm.iteso.mx/share/concentrado_gp2016_20161004.pdf",
+   "fetched": "2026-12-12T16:53:17+00:00",
+   "sha256_source": "fc03c1d397a615114719b4195caac87e8403d8d12ed5c45aaa010fcb04b4b1c5",
+   "at": "a/gran-premio-mexico/gran-premio-mexico-2016/standings/20240422-wayback-2a477d58/concentrado_gp2016_20161004.pdf"
   },
   {
    "contest": "gran-premio-mexico-2016",
@@ -15506,6 +16029,236 @@
    "sha256_source": "5f2335b5f53bec23cd8207c4d727a0a8a90293c88a5ac07db8ee1f35bbb91a18"
   },
   {
+   "contest": "hong-kong-chapter-2010",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2010/winners/20240525-wayback-ef867bcb/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:29:20+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2010",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2010/winners/20261215-live-e9398693/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:27:38+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2011",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2011/report/20120519-wayback-8592e589/page.html",
+   "url": "http://acmhk.cse.ust.hk/programming_contest.php",
+   "fetched": "2026-12-15T01:29:30+00:00",
+   "sha256_source": "a13e5e616d7e98871b162c58df52babaad1cf044a25c7d1561ffc349f62e13a0"
+  },
+  {
+   "contest": "hong-kong-chapter-2011",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2011/winners/20240525-wayback-ef867bcb/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:29:24+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2011",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2011/winners/20261215-live-e9398693/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:27:45+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2012",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2012/winners/20240525-wayback-ef867bcb/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:29:33+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2012",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2012/winners/20261215-live-e9398693/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:29:04+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2013",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2013/report/20130702-wayback-4682243c/ACM-HK-programming-contest-2013.doc",
+   "url": "http://acmhk.cse.ust.hk/forms/ACM-HK-programming-contest-2013.doc",
+   "fetched": "2026-12-15T01:29:57+00:00",
+   "sha256_source": "019e767df0ab661e4141f46a20f9e05a138b1a73b7339309be88dadb34244cd7"
+  },
+  {
+   "contest": "hong-kong-chapter-2013",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2013/winners/20240525-wayback-ef867bcb/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:29:38+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2013",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2013/winners/20261215-live-e9398693/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:29:07+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2014",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2014/winners/20240525-wayback-ef867bcb/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:31:29+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2014",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2014/winners/20261215-live-e9398693/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:29:13+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2015",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2015/winners/20240525-wayback-ef867bcb/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:31:32+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2015",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2015/winners/20261215-live-e9398693/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:29:16+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2016",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2016/winners/20240525-wayback-ef867bcb/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:31:38+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2016",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2016/winners/20261215-live-e9398693/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:31:25+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2017",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2017/scoreboard/20180212-wayback-4e24c290/page.html",
+   "url": "http://acmhk.cs.cityu.edu.hk/contest/2017/scoreboard",
+   "fetched": "2026-12-15T01:31:36+00:00",
+   "sha256_source": "a57021e9014ac96c69197453a87db2d454656735680ff8a24ecc663ddb988217"
+  },
+  {
+   "contest": "hong-kong-chapter-2017",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2017/web/20220624-wayback-5a2cc822/page.html",
+   "url": "http://acmhk.cs.cityu.edu.hk/contest/2017",
+   "fetched": "2026-12-15T02:12:51+00:00",
+   "sha256_source": "a19ed5f58c9d20ab08cdf41a1775294242829bf91f7d84b20c9bbab8f8183975"
+  },
+  {
+   "contest": "hong-kong-chapter-2017",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2017/winners/20240525-wayback-ef867bcb/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:31:42+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2017",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2017/winners/20261215-live-e9398693/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:31:30+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2018",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2018/web/20180522-wayback-4696a6ac/page.html",
+   "url": "http://acmhk.cs.cityu.edu.hk/contest/2018",
+   "fetched": "2026-12-15T02:12:40+00:00",
+   "sha256_source": "558be06ef7c90fe67bdf9f6e08b658098ea9e99a0de4142c77fe7cbe7c554232"
+  },
+  {
+   "contest": "hong-kong-chapter-2018",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2018/winners/20240525-wayback-ef867bcb/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:31:44+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
+   "contest": "hong-kong-chapter-2018",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2018/winners/20261215-live-e9398693/past.html",
+   "url": "https://acmhk.comp.polyu.edu.hk/contest/past.html",
+   "fetched": "2026-12-15T01:31:33+00:00",
+   "sha256_source": "ab6164f8e3a77a189e1b7298a8f227ebf04dc0a6a912b2f2a2f7ce8734645c24"
+  },
+  {
    "contest": "hong-kong-preliminary-2016",
    "artifact": "standings",
    "shard": 10,
@@ -15794,6 +16547,16 @@
    "url": "https://www.codechef.com/ACM16INF",
    "fetched": "2026-12-08T13:43:47+00:00",
    "sha256_source": "44733e9419b6b5d8233e8940820c690a443deeb307f04921ae40211ecf2d5daf"
+  },
+  {
+   "contest": "india-2016",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/india/india-2016/report/20170110-wayback-54947300/HowtoReachGwalior_Final.pdf",
+   "url": "http://icpcindiafinal.in/HowtoReachGwalior_Final.pdf",
+   "fetched": "2026-12-12T15:59:38+00:00",
+   "sha256_source": "132c822e3bf715a3073620721661875415f54a4c3204c464854046afc9f3ab17"
   },
   {
    "contest": "india-2016",
@@ -16097,6 +16860,16 @@
   },
   {
    "contest": "jakarta-2013",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/jakarta/jakarta-2013/report/20261210-live-3c77e225/InvitationProvincialContestMeeting.pdf",
+   "url": "https://competition.binus.ac.id/icpc2013//InvitationProvincialContestMeeting.pdf",
+   "fetched": "2026-12-09T17:26:16+00:00",
+   "sha256_source": "84ad63eed7dbcb5921bcf9b00eda08d59a92fc78783bb93f730a6be11a3eb305"
+  },
+  {
+   "contest": "jakarta-2013",
    "artifact": "scoreboard",
    "shard": 10,
    "repo": "replay-10",
@@ -16324,6 +17097,16 @@
    "url": "https://competition.binus.ac.id/icpc2016/index.php/problemset",
    "fetched": "2026-11-02T15:32:34+00:00",
    "sha256_source": "901b1dbc7ca66cee6d1fe695962aeff7b014e5ee47542a80a439e4da8962f49e"
+  },
+  {
+   "contest": "jakarta-2016",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/jakarta/jakarta-2016/report/20261210-live-8b72d218/report_2016.pdf",
+   "url": "https://competition.binus.ac.id/icpc2016/report_2016.pdf",
+   "fetched": "2026-12-09T16:55:08+00:00",
+   "sha256_source": "cb1063daffb4bb7b55734f1301bb051bbedcd389ec875493739e0f0d291839c5"
   },
   {
    "contest": "jakarta-2016",
@@ -16714,6 +17497,16 @@
    "url": "http://www.cs.titech.ac.jp/icpc2012/regional-contest/teams-e.html",
    "fetched": "2026-11-16T16:15:16+00:00",
    "sha256_source": "c9595f0acd6b009fe036c5dba826542cb3b7140d743518b0ff7b8b3802486f8f"
+  },
+  {
+   "contest": "japan-2013",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/japan/japan-2013/report/20150701-wayback-d4057b3c/poster1.pdf",
+   "url": "http://sparth.u-aizu.ac.jp/icpc2013/images/poster1.pdf",
+   "fetched": "2026-12-12T18:13:06+00:00",
+   "sha256_source": "fe48a372e5479f0f1a98bdc989359d9dc76bc6efeb7d455a1a3435c6b3314b6a"
   },
   {
    "contest": "japan-2013",
@@ -18323,6 +19116,16 @@
   },
   {
    "contest": "kolkata-kanpur-preliminary-2018",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/kolkata-kanpur-preliminary/kolkata-kanpur-preliminary-2018/report/20181123-wayback-0c7c29f8/PrelimRules.pdf",
+   "url": "http://icpckolkata.in/PrelimRules.pdf",
+   "fetched": "2026-12-12T18:12:49+00:00",
+   "sha256_source": "17741e37389c3fdd5d9f583cbc49427b1e9001c091410074524878b0cb7d57f3"
+  },
+  {
+   "contest": "kolkata-kanpur-preliminary-2018",
    "artifact": "standings",
    "shard": 10,
    "repo": "replay-10",
@@ -18391,6 +19194,16 @@
    "url": "https://www.codechef.com/KOL18ROL",
    "fetched": "2026-11-02T15:34:25+00:00",
    "sha256_source": "683202b5603f472b53c4f5d7cfce103cb62dada62bd6d9db345da9729551f71c"
+  },
+  {
+   "contest": "kolkata-kanpur-2018",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/kolkata-kanpur/kolkata-kanpur-2018/report/20181222-wayback-563a6a54/HowtoReach_GNIT.pdf",
+   "url": "http://icpckolkata.in/HowtoReach_GNIT.pdf",
+   "fetched": "2026-12-12T16:11:53+00:00",
+   "sha256_source": "5914e70642624aeeb27306f3abc768799852a201b6d9ac01baf6accf12ba6836"
   },
   {
    "contest": "kolkata-kanpur-2018",
@@ -20814,6 +21627,16 @@
    "sha256_source": "afbd10df1cafe19d9247b1ce666a3bd4ebe637e4d59b2914da0efef157250019"
   },
   {
+   "contest": "mcpc-2012",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/mcpc/mcpc-2012/web/20130421-wayback-b47bf58e/page.html",
+   "url": "http://mcicpc.cs.atu.edu/",
+   "fetched": "2026-12-15T02:13:41+00:00",
+   "sha256_source": "038ddbf82fbe604d306a88c95bb26255c281dd3a6ef124582600d312770ff196"
+  },
+  {
    "contest": "mcpc-2013",
    "artifact": "scoreboard",
    "shard": 10,
@@ -22324,6 +23147,16 @@
    "sha256_source": "14f7526a2c3363af796210bfcaafa9a30b52d7bd27bc3895956112aa2a000490"
   },
   {
+   "contest": "ncna-2012",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ncna/ncna-2012/web/20130505-wayback-2dc5646b/page.html",
+   "url": "http://ncna-region.unl.edu/",
+   "fetched": "2026-12-15T02:14:43+00:00",
+   "sha256_source": "67a91095b7a946047c1bf7ae1691a5a128eab7b18d52533d27523ec27dc62bd0"
+  },
+  {
    "contest": "ncna-2013",
    "artifact": "standings",
    "shard": 10,
@@ -22735,6 +23568,27 @@
   },
   {
    "contest": "nena-atlantic-2010",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/nena-atlantic/nena-atlantic-2010/report/20231216-wayback-fb9b2045/TeamInstructions.pdf",
+   "url": "https://scienceatlantic.ca/wp/site/wp-content/uploads/2014/07/TeamInstructions.pdf",
+   "fetched": "2026-12-10T01:04:03+00:00",
+   "sha256_source": "ec3f183d1ef8f617fa5664f8c414e37a374acd379ab7cb64c27d5864ab532a86"
+  },
+  {
+   "contest": "nena-atlantic-2010",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/nena-atlantic/nena-atlantic-2010/report/20261210-live-b4d6620f/TeamInstructions.pdf",
+   "url": "https://scienceatlantic.ca/wp/site/wp-content/uploads/2014/07/TeamInstructions.pdf",
+   "fetched": "2026-12-10T01:03:53+00:00",
+   "sha256_source": "ec3f183d1ef8f617fa5664f8c414e37a374acd379ab7cb64c27d5864ab532a86",
+   "at": "a/nena-atlantic/nena-atlantic-2010/report/20231216-wayback-fb9b2045/TeamInstructions.pdf"
+  },
+  {
+   "contest": "nena-atlantic-2010",
    "artifact": "scoreboard",
    "shard": 10,
    "repo": "replay-10",
@@ -22763,6 +23617,27 @@
    "url": "https://icpc.global/regionals/finder/Saint-Marys-2011/standings",
    "fetched": "2026-04-26",
    "sha256_source": "148d13c2acf591c626e0953b385a334e161a078c4a73a33ce9c63b7b1ed4461c"
+  },
+  {
+   "contest": "nena-atlantic-2011",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/nena-atlantic/nena-atlantic-2011/report/20231112-wayback-578feaa2/Instruct11.pdf",
+   "url": "https://scienceatlantic.ca/wp/site/wp-content/uploads/2014/07/Instruct11.pdf",
+   "fetched": "2026-12-10T01:04:01+00:00",
+   "sha256_source": "a9ddc6ccb23d341af70e511a62dafb3952274c9f08ca522ca5f56195650b2303"
+  },
+  {
+   "contest": "nena-atlantic-2011",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/nena-atlantic/nena-atlantic-2011/report/20261210-live-e9a744c4/Instruct11.pdf",
+   "url": "https://scienceatlantic.ca/wp/site/wp-content/uploads/2014/07/Instruct11.pdf",
+   "fetched": "2026-12-10T01:03:49+00:00",
+   "sha256_source": "a9ddc6ccb23d341af70e511a62dafb3952274c9f08ca522ca5f56195650b2303",
+   "at": "a/nena-atlantic/nena-atlantic-2011/report/20231112-wayback-578feaa2/Instruct11.pdf"
   },
   {
    "contest": "nena-atlantic-2011",
@@ -23019,6 +23894,16 @@
   },
   {
    "contest": "nena-east-2010",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/nena-east/nena-east-2010/problemset/20101120-wayback-2e6ec788/bospre2010_problems.pdf",
+   "url": "http://www.seas.harvard.edu/hc3/bospre/2010/bospre2010_problems.pdf",
+   "fetched": "2026-12-14T20:56:37+00:00",
+   "sha256_source": "defccab851e663dd4d755b5ea4b7f2c278838e8208752ea6c86377a2a1e6e22f"
+  },
+  {
+   "contest": "nena-east-2010",
    "artifact": "standings",
    "shard": 10,
    "repo": "replay-10",
@@ -23029,6 +23914,16 @@
   },
   {
    "contest": "nena-east-2011",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/nena-east/nena-east-2011/problemset/20111115-wayback-a40460de/bospre2011_problems.pdf",
+   "url": "http://www.seas.harvard.edu/hc3/bospre/2011/bospre2011_problems.pdf",
+   "fetched": "2026-12-14T20:58:01+00:00",
+   "sha256_source": "e766201134f63d24fcf2b47a1293f3425b73336242abb0725af22581258b938f"
+  },
+  {
+   "contest": "nena-east-2011",
    "artifact": "standings",
    "shard": 10,
    "repo": "replay-10",
@@ -23036,6 +23931,16 @@
    "url": "https://icpc.global/regionals/finder/BOSPRE-Preliminary-2012/standings",
    "fetched": "2026-04-26",
    "sha256_source": "28494f1db1df0d88bb472d546cc749a2eed15a4d054d9930cabf8975efde8f7a"
+  },
+  {
+   "contest": "nena-east-2012",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/nena-east/nena-east-2012/problemset/20130114-wayback-73464e74/bospre2012_problems.pdf",
+   "url": "http://www.seas.harvard.edu/hc3/bospre/2012/bospre2012_problems.pdf",
+   "fetched": "2026-12-14T20:59:03+00:00",
+   "sha256_source": "9216ae24aa6374cd29f34ae57fa2c9587e63101f5ba5a2271059050e7c148339"
   },
   {
    "contest": "nena-east-2012",
@@ -23176,6 +24081,16 @@
    "artifact": "scoreboard",
    "shard": 10,
    "repo": "replay-10",
+   "path": "a/nena-east/nena-east-2017/scoreboard/20180403-wayback-835b39d5/scoreboard.web.pdf",
+   "url": "https://hc3.seas.harvard.edu/hc3/bospre/2017/scoreboard.web.pdf",
+   "fetched": "2026-12-12T16:11:23+00:00",
+   "sha256_source": "4a9af52d3ff091e56a3662478a89788062636719ab80d6a21f6157d540cc557a"
+  },
+  {
+   "contest": "nena-east-2017",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
    "path": "a/nena-east/nena-east-2017/scoreboard/2026-09-01-wayback-f030066c/page.html",
    "url": "https://web.archive.org/web/20241116211001/https://hc3.seas.harvard.edu/hc3/bospre/2017/scoreboard.web",
    "fetched": "2026-09-01T08:13:28+00:00",
@@ -23210,6 +24125,16 @@
    "url": "http://hc3.seas.harvard.edu/hc3/bospre/2018/",
    "fetched": "2026-04-15T09:29:42Z",
    "sha256_source": "e506a5ee749cf849c51e14765d3c9ad5142630bd32746fda66f13db98c2bd16e"
+  },
+  {
+   "contest": "nena-east-2018",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/nena-east/nena-east-2018/scoreboard/20181105-wayback-1c289f63/scoreboard.web.pdf",
+   "url": "https://hc3.seas.harvard.edu/hc3/bospre/2018/scoreboard.web.pdf",
+   "fetched": "2026-12-12T16:11:25+00:00",
+   "sha256_source": "785c404f27188d253987191f6905167d2876b786843567149c34d0985c43946f"
   },
   {
    "contest": "nena-east-2018",
@@ -23500,6 +24425,26 @@
    "url": "https://icpc.global/regionals/finder/Northern-Eurasia-2018/standings",
    "fetched": "2026-04-26",
    "sha256_source": "6b7d5c51074883d8d65199e08af2572ba7979eb4f1fb468f27842ace178fab11"
+  },
+  {
+   "contest": "nerc-2017",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/nerc/nerc-2017/web/20171206-wayback-03cd2731/2017.html",
+   "url": "https://neerc.ifmo.ru/archive/2017.html",
+   "fetched": "2026-12-14T21:00:02+00:00",
+   "sha256_source": "4716e1b3d935baed670baa714b7bab6bc8b7ea7ccf9a05d429c668f3f7c3900f"
+  },
+  {
+   "contest": "nerc-2017",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/nerc/nerc-2017/web/20261214-live-5d174ad6/2017.html",
+   "url": "https://neerc.ifmo.ru/archive/2017.html",
+   "fetched": "2026-12-14T20:59:45+00:00",
+   "sha256_source": "ed0cb205b304c41cdaaeedcb8732469577e5b73f7128654a3e4c66f7f93e5480"
   },
   {
    "contest": "nerc-2018",
@@ -26292,6 +27237,16 @@
   },
   {
    "contest": "qingdao-online-2018",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/qingdao-online/qingdao-online-2018/report/20181210-wayback-a8e857be/instructions.html",
+   "url": "http://acm.zju.edu.cn/contest-materials/qdol2018/instructions.html",
+   "fetched": "2026-12-15T01:41:35+00:00",
+   "sha256_source": "67abe45cb83651d47701dab3f2bc643ef5fb5741980404cfe1b6d8808b736840"
+  },
+  {
+   "contest": "qingdao-online-2018",
    "artifact": "standings",
    "shard": 10,
    "repo": "replay-10",
@@ -28022,6 +28977,16 @@
   },
   {
    "contest": "seerc-2013",
+   "artifact": "problemset",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/seerc/seerc-2013/problemset/20261114-live-520737d1/page.pdf",
+   "url": "https://seerc.icpc.global/2013/prob/probleme/Time%20Limits.pdf",
+   "fetched": "2026-11-14T11:13:08+00:00",
+   "sha256_source": "e47f7f200ade36eddfc4a21d4c38dd13b2ebbd7626081c857c332b3036154423"
+  },
+  {
+   "contest": "seerc-2013",
    "artifact": "report",
    "shard": 10,
    "repo": "replay-10",
@@ -29054,6 +30019,26 @@
    "sha256_source": "08d5df2b7be4f6ccaffbe630042d8e1865bc61b0a85c5fb419a3eaaae23f85e8"
   },
   {
+   "contest": "singapore-2015",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/singapore/singapore-2015/web/20220412-wayback-9be9f760/page.html",
+   "url": "https://www.comp.nus.edu.sg/~acmicpc/2015/",
+   "fetched": "2026-12-14T21:53:59+00:00",
+   "sha256_source": "096258a0650fcc54af6a508566fd5b06713dabd64c99916d12ca8036eedf86a9"
+  },
+  {
+   "contest": "singapore-2015",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/singapore/singapore-2015/web/20261214-live-7dcd4cb1/page.html",
+   "url": "https://www.comp.nus.edu.sg/~acmicpc/2015/",
+   "fetched": "2026-12-14T21:53:01+00:00",
+   "sha256_source": "d7e7bdbbb441035edf8bf0e4dd8e513b22aa3fdfa9d7b46f111e14d72b4e37be"
+  },
+  {
    "contest": "singapore-2018",
    "artifact": "scoreboard",
    "shard": 10,
@@ -29082,6 +30067,26 @@
    "url": "https://icpc.global/regionals/finder/Asia-Singapore-2019/standings",
    "fetched": "2026-04-26",
    "sha256_source": "7e3b7cf33c71a0819efa81784fecdb17cdfe5ab69e487b851e9119296f166b13"
+  },
+  {
+   "contest": "skp-2015",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/skp/skp-2015/scoreboard/20240526-wayback-c62e195e/Scoreboard.html",
+   "url": "https://chipcie.wisv.ch/archive/2015/skp/Scoreboard.html",
+   "fetched": "2026-12-09T17:53:55+00:00",
+   "sha256_source": "283f69c3cfbe306778dc96f5ab78a79f2338d7aae0930c575399ccbb1a95efa9"
+  },
+  {
+   "contest": "skp-2015",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/skp/skp-2015/scoreboard/20261210-live-5bd2a051/Scoreboard.html",
+   "url": "https://chipcie.wisv.ch/archive/2015/skp/Scoreboard.html",
+   "fetched": "2026-12-09T17:53:34+00:00",
+   "sha256_source": "283f69c3cfbe306778dc96f5ab78a79f2338d7aae0930c575399ccbb1a95efa9"
   },
   {
    "contest": "slovenia-2010",
@@ -31446,6 +32451,16 @@
    "sha256_source": "d6fd8dfe51a8e88e5b3347c6a42fec0371780cf0194645c216fac3be8c868110"
   },
   {
+   "contest": "south-pacific-2013",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/south-pacific/south-pacific-2013/web/20131213-wayback-da3e41a3/page.html",
+   "url": "http://www.sppcontest.org/",
+   "fetched": "2026-12-15T02:16:59+00:00",
+   "sha256_source": "9671ce0f1d66e411ab90b8bee8d47687b858a34f906dc96ed19c1433ae5334a7"
+  },
+  {
    "contest": "south-pacific-2014",
    "artifact": "external-standings",
    "shard": 10,
@@ -31584,6 +32599,16 @@
    "url": "https://icpc.global/regionals/finder/South-Pacific-Finals-2016/standings",
    "fetched": "2026-04-26",
    "sha256_source": "072dd572025d8fd19f29a54b59be2cf55e4ce071491d87a2d3f4176f512e7a7f"
+  },
+  {
+   "contest": "south-pacific-2015",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/south-pacific/south-pacific-2015/web/20151011-wayback-3a5452ac/page.html",
+   "url": "http://www.sppcontest.org",
+   "fetched": "2026-12-15T02:20:25+00:00",
+   "sha256_source": "62125475f06eba6718e6e1cebb1556f78d0ca195f51cde6e874d3bc1d3f2628b"
   },
   {
    "contest": "south-pacific-2016",
@@ -33114,6 +34139,26 @@
    "url": "https://icpc.global/regionals/finder/Taiwan-National-2016/standings",
    "fetched": "2026-04-26",
    "sha256_source": "a9226ad17af13a0fb92e589e4172ee02a9e85f454b718dc4269da5232590dba3"
+  },
+  {
+   "contest": "taiwan-ncpc-2016",
+   "artifact": "rankings",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/taiwan-ncpc/taiwan-ncpc-2016/rankings/20160703-wayback-c54e8378/page.html",
+   "url": "https://www.chinatimes.com/realtimenews/20160702004318-260405",
+   "fetched": "2026-11-22T12:23:29+00:00",
+   "sha256_source": "cfb719a324ab9a872f3abd28aa4ce4e90118216ac576d5b4cb2f7e960b9f2fe9"
+  },
+  {
+   "contest": "taiwan-ncpc-2016",
+   "artifact": "rankings",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/taiwan-ncpc/taiwan-ncpc-2016/rankings/20261122-live-a404dd35/page.html",
+   "url": "https://www.chinatimes.com/realtimenews/20160702004318-260405",
+   "fetched": "2026-11-22T12:23:28+00:00",
+   "sha256_source": "e80cee9ed057c5ca100ddbdef243e7b9a582d20486f9c56ba15c8b0c98df1fbf"
   },
   {
    "contest": "taiwan-ncpc-2016",
@@ -34989,6 +36034,16 @@
    "sha256_source": "10cc0d6bd6fe9dd9faa46816ef786be53d5968745bcbcdb967a108f196bba262"
   },
   {
+   "contest": "tianjin-2010",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/tianjin/tianjin-2010/web/20100916-wayback-740fd70b/page.html",
+   "url": "http://acm.tju.edu.cn/tj2010",
+   "fetched": "2026-12-15T02:17:05+00:00",
+   "sha256_source": "ac7a075a020612a609a7660908a17ce7a2e42c3d5551f92dab491dbc53fb9af2"
+  },
+  {
    "contest": "tianjin-2012",
    "artifact": "external-standings",
    "shard": 10,
@@ -36085,6 +37140,56 @@
    "url": "https://acmallukrainian.ho.ua/2017/2/standings.html",
    "fetched": "2026-10-23T20:16:49+00:00",
    "sha256_source": "b902d47e251252378e52fb4e9eac7f61f26923b03284320d59212ce696d5c860"
+  },
+  {
+   "contest": "ukraine-2017",
+   "artifact": "standings",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ukraine/ukraine-2017/standings/20220226-wayback-2ecf7b85/pdzh.docx",
+   "url": "https://vntu.edu.ua/images/aucpc2/pdzh.docx",
+   "fetched": "2026-12-12T15:54:15+00:00",
+   "sha256_source": "f78eaa707ca8a9f39bf0ac1c8cf9359e34a77863905f02da138c0bbee49e559b"
+  },
+  {
+   "contest": "ukraine-2017",
+   "artifact": "standings",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ukraine/ukraine-2017/standings/20220226-wayback-60cb48de/pn.docx",
+   "url": "https://vntu.edu.ua/images/aucpc2/pn.docx",
+   "fetched": "2026-12-12T15:54:10+00:00",
+   "sha256_source": "f7096e1ac2d8dcfee2f8a26e7bd2dd717d6ec6c523d4560d5865acf87f439f34"
+  },
+  {
+   "contest": "ukraine-2017",
+   "artifact": "standings",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ukraine/ukraine-2017/standings/20220226-wayback-6802f52a/zah.docx",
+   "url": "https://vntu.edu.ua/images/aucpc2/zah.docx",
+   "fetched": "2026-12-12T15:54:36+00:00",
+   "sha256_source": "29293172790390c8ba78d078f0e5f80a345a2621f9b90a988325d784cb424c90"
+  },
+  {
+   "contest": "ukraine-2017",
+   "artifact": "standings",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ukraine/ukraine-2017/standings/20220226-wayback-7e579f78/sh.docx",
+   "url": "https://vntu.edu.ua/images/aucpc2/sh.docx",
+   "fetched": "2026-12-12T15:54:07+00:00",
+   "sha256_source": "530d80c690a31628fc8956eba47ace0b12e8a683df28f8f6dc1c48611bc9b329"
+  },
+  {
+   "contest": "ukraine-2017",
+   "artifact": "standings",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/ukraine/ukraine-2017/standings/20220226-wayback-7fa55bb8/pivd.docx",
+   "url": "https://vntu.edu.ua/images/aucpc2/pivd.docx",
+   "fetched": "2026-12-12T15:54:12+00:00",
+   "sha256_source": "e8114589690e3a910b6bbf67a7b067be2656b1d7e6268d672e3a84c431d8b8a2"
   },
   {
    "contest": "ukraine-2017",
@@ -37859,6 +38964,26 @@
    "sha256_source": "1be065d1ca670d8fc0f807352ac3d9de2132c0cb55884d6b8ba94115a44a23a8"
   },
   {
+   "contest": "vietnam-central-2017",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/vietnam-central/vietnam-central-2017/scoreboard/20261212-live-2d4220b7/scoreboard.html",
+   "url": "https://icpcvn.github.io/2017/central/scoreboard.html",
+   "fetched": "2026-12-12T18:14:48+00:00",
+   "sha256_source": "9639806d8a5c2f060d2797c2122ecd678b2bb40449193b3c093723461e129961"
+  },
+  {
+   "contest": "vietnam-central-2018",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/vietnam-central/vietnam-central-2018/scoreboard/20261212-live-645c52db/scoreboard.html",
+   "url": "https://icpcvn.github.io/2018/central/scoreboard.html",
+   "fetched": "2026-12-12T18:15:51+00:00",
+   "sha256_source": "f7b3a1be85bffb6d936e3134e0ecddf250ddfe5ed0686faaf2a83abe843b86ab"
+  },
+  {
    "contest": "vietnam-national-first-round-2014",
    "artifact": "scoreboard",
    "shard": 10,
@@ -37913,10 +39038,41 @@
    "artifact": "report",
    "shard": 10,
    "repo": "replay-10",
+   "path": "a/vietnam-national/vietnam-national-2012/report/20241003-wayback-134bbc5f/trai-nghiem-cung-lap-trinh-acmicpc.pdf",
+   "url": "https://files02.duytan.edu.vn/svruploads/news-duytan/uploads/files/trai-nghiem-cung-lap-trinh-acmicpc.pdf",
+   "fetched": "2026-12-12T16:59:03+00:00",
+   "sha256_source": "83e558ca03c74a801fdae719a67029ffb73823fe250d10abf034d06298c674fa"
+  },
+  {
+   "contest": "vietnam-national-2012",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
    "path": "a/vietnam-national/vietnam-national-2012/report/20261123-live-e144b705/page.html",
    "url": "https://duytan.edu.vn/news/en/undergraduate/dtu-students-participate-in-the-acmicpc-programming-contest-1ej",
    "fetched": "2026-11-23T13:22:37+00:00",
    "sha256_source": "3e0672dce6479546e5d8ad3d89b0972f2b08c0d0e894665fc25ce66c352c4dab"
+  },
+  {
+   "contest": "vietnam-national-2012",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/vietnam-national/vietnam-national-2012/report/20261212-live-43a1c042/trai-nghiem-cung-lap-trinh-acmicpc.doc",
+   "url": "https://files02.duytan.edu.vn/svruploads/news-duytan/uploads/files/trai-nghiem-cung-lap-trinh-acmicpc.doc",
+   "fetched": "2026-12-12T16:55:04+00:00",
+   "sha256_source": "5e590a9d8fd2173dd7808ae417732af3178d1e0f135dcaecaec0e9106125f1e9"
+  },
+  {
+   "contest": "vietnam-national-2012",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/vietnam-national/vietnam-national-2012/report/20261212-live-fcad7edd/trai-nghiem-cung-lap-trinh-acmicpc.pdf",
+   "url": "https://files02.duytan.edu.vn/svruploads/news-duytan/uploads/files/trai-nghiem-cung-lap-trinh-acmicpc.pdf",
+   "fetched": "2026-12-12T16:55:08+00:00",
+   "sha256_source": "83e558ca03c74a801fdae719a67029ffb73823fe250d10abf034d06298c674fa",
+   "at": "a/vietnam-national/vietnam-national-2012/report/20241003-wayback-134bbc5f/trai-nghiem-cung-lap-trinh-acmicpc.pdf"
   },
   {
    "contest": "vietnam-national-2012",
@@ -37963,6 +39119,16 @@
    "artifact": "report",
    "shard": 10,
    "repo": "replay-10",
+   "path": "a/vietnam-national/vietnam-national-2013/report/20250517-wayback-57e14418/4-doi-tuyen-duy-tan-gianh-tam-ve-chinh-thuc-tham-du-acmicpc-chau-a.pdf",
+   "url": "https://files02.duytan.edu.vn/svruploads/news-duytan/uploads/files/4-doi-tuyen-duy-tan-gianh-tam-ve-chinh-thuc-tham-du-acmicpc-chau-a.pdf",
+   "fetched": "2026-12-12T16:59:06+00:00",
+   "sha256_source": "5bf87441a8e5cdece4896d61f00417aa3ba7c4847c742d2e5e406f6d3ae6821b"
+  },
+  {
+   "contest": "vietnam-national-2013",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
    "path": "a/vietnam-national/vietnam-national-2013/report/20260306-wayback-7cd36e5d/page.html",
    "url": "https://duytan.edu.vn/news/en/achievements/four-dtu-teams-qualify-for-the-2013-acmicpc-asia-regional-contest-e3k",
    "fetched": "2026-11-23T13:22:42+00:00",
@@ -37977,6 +39143,27 @@
    "url": "https://duytan.edu.vn/news/en/achievements/four-dtu-teams-qualify-for-the-2013-acmicpc-asia-regional-contest-e3k",
    "fetched": "2026-11-23T13:22:38+00:00",
    "sha256_source": "33168fef55d826a83ddb99a1331b209969d19020771f18a7c709febf3897888a"
+  },
+  {
+   "contest": "vietnam-national-2013",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/vietnam-national/vietnam-national-2013/report/20261212-live-17d76849/4-doi-tuyen-duy-tan-gianh-tam-ve-chinh-thuc-tham-du-acmicpc-chau-a.doc",
+   "url": "https://files02.duytan.edu.vn/svruploads/news-duytan/uploads/files/4-doi-tuyen-duy-tan-gianh-tam-ve-chinh-thuc-tham-du-acmicpc-chau-a.doc",
+   "fetched": "2026-12-12T16:55:12+00:00",
+   "sha256_source": "43cc8655316364ac6081c45a56a08d4915cf3e019c6acc69eaaf2c5bbd75968c"
+  },
+  {
+   "contest": "vietnam-national-2013",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/vietnam-national/vietnam-national-2013/report/20261212-live-a08d4247/4-doi-tuyen-duy-tan-gianh-tam-ve-chinh-thuc-tham-du-acmicpc-chau-a.pdf",
+   "url": "https://files02.duytan.edu.vn/svruploads/news-duytan/uploads/files/4-doi-tuyen-duy-tan-gianh-tam-ve-chinh-thuc-tham-du-acmicpc-chau-a.pdf",
+   "fetched": "2026-12-12T16:55:36+00:00",
+   "sha256_source": "5bf87441a8e5cdece4896d61f00417aa3ba7c4847c742d2e5e406f6d3ae6821b",
+   "at": "a/vietnam-national/vietnam-national-2013/report/20250517-wayback-57e14418/4-doi-tuyen-duy-tan-gianh-tam-ve-chinh-thuc-tham-du-acmicpc-chau-a.pdf"
   },
   {
    "contest": "vietnam-national-2013",
@@ -37997,6 +39184,16 @@
    "url": "https://codeforces.com/gym/100541",
    "fetched": "2026-10-23T20:21:21+00:00",
    "sha256_source": "3fdd58da71ec2b3d21af1e4cfb7016393489013cad01bd3b4aab0217cdba733a"
+  },
+  {
+   "contest": "vietnam-national-2014",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/vietnam-national/vietnam-national-2014/scoreboard/20261216-live-32e71b89/page.pdf",
+   "url": "https://www.mediafire.com/file/cwvozrc9px668b4/board_final.pdf/file",
+   "fetched": "2026-12-16T02:22:20+00:00",
+   "sha256_source": "1f382bb54523d766a283427fcdbdb057c6870583adbbb1f31c67e58dddf25912"
   },
   {
    "contest": "vietnam-national-2014",
@@ -38047,6 +39244,16 @@
    "url": "http://acmicpc2016.fpt.edu.vn/domjudge/public/",
    "fetched": "2026-11-23T13:22:58+00:00",
    "sha256_source": "253262c6ce1f8b35d007e6eacfbf2d63ec0c605617eec282b65f332f586ad86f"
+  },
+  {
+   "contest": "vietnam-national-2016",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/vietnam-national/vietnam-national-2016/scoreboard/20261212-live-597a9b96/scoreboard.html",
+   "url": "https://icpcvn.github.io/2016/national/scoreboard.html",
+   "fetched": "2026-12-12T16:43:26+00:00",
+   "sha256_source": "99cb8b4892c83bfa393d79f8071637e4ad46142cf6d8af0577a010b8a9da8de1"
   },
   {
    "contest": "vietnam-national-2016",
@@ -38249,6 +39456,36 @@
    "sha256_source": "df76d418fef3a6f53ccc1dabb1924a00cc36d216d98e895aef67451d3a59771a"
   },
   {
+   "contest": "vietnam-northern-2018",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/vietnam-northern/vietnam-northern-2018/scoreboard/20261212-live-744e6532/Scoreboard.html",
+   "url": "https://icpcvn.github.io/2018/northern/Scoreboard.html",
+   "fetched": "2026-12-12T18:15:53+00:00",
+   "sha256_source": "09be63758f527d09a4b36c05e911502daa72fded7d93421230a3f974daa2e00c"
+  },
+  {
+   "contest": "vietnam-southern-2017",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/vietnam-southern/vietnam-southern-2017/scoreboard/20261212-live-6f7f8cc6/scoreboard.html",
+   "url": "https://icpcvn.github.io/2017/southern/scoreboard.html",
+   "fetched": "2026-12-12T18:15:49+00:00",
+   "sha256_source": "3b7ff8027865b07ab525b215717468446944e6f211f25ffbee3118ed02c116b0"
+  },
+  {
+   "contest": "vietnam-southern-2018",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/vietnam-southern/vietnam-southern-2018/scoreboard/20261212-live-20580d3d/Scoreboard.html",
+   "url": "https://icpcvn.github.io/2018/southern/Scoreboard.html",
+   "fetched": "2026-12-12T18:15:56+00:00",
+   "sha256_source": "b39e80883a0c58d5359d59a235e3bc34888be2f8ef499fecb0ccd4a331f3152d"
+  },
+  {
    "contest": "vietnam-2010",
    "artifact": "external-standings",
    "shard": 10,
@@ -38347,6 +39584,16 @@
    "url": "http://acmicpc-vietnam.github.io/2015/regional/scoreboard.html",
    "fetched": "2026-04-15T08:43:08Z",
    "sha256_source": "f27a70ae9daad7d709561b3f1a2ca712212d1304093f8a9d806a536536c08b23"
+  },
+  {
+   "contest": "vietnam-2015",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/vietnam/vietnam-2015/report/20261212-live-524c4074/FinalReport.pdf",
+   "url": "https://icpcvn.github.io/2015/regional/FinalReport.pdf",
+   "fetched": "2026-12-12T16:33:57+00:00",
+   "sha256_source": "b497c46f6d5121c0e5be55d96e491531fb66a7e5eadffc9a2031df1be86628e7"
   },
   {
    "contest": "vietnam-2015",
