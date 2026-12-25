@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:45:44+00:00",
+ "generated": "2026-12-25T19:51:54+00:00",
  "shard": 10,
  "shards": {
   "1": "replay",
@@ -7559,6 +7559,36 @@
    "sha256_source": "333b366100431ada9c7741dc86856489fc5d2ee0352a978b7ab3b4cfbc1b66fe"
   },
   {
+   "contest": "calgary-2014",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/calgary/calgary-2014/scoreboard/20150126-wayback-72498a20/page.html",
+   "url": "http://psc.cpsc.ucalgary.ca/ccpc/2014/contest/scores.php?guest=yes",
+   "fetched": "2026-12-25T18:46:19+00:00",
+   "sha256_source": "4b37aafb7749e73e74b85c5db71e36e8bc2be8586dc190aa3a52d402e43218b7"
+  },
+  {
+   "contest": "calgary-2016",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/calgary/calgary-2016/scoreboard/20181005-wayback-3306c080/page.html",
+   "url": "http://cpc.cpsc.ucalgary.ca/ccpc/2016/contest/div2/scores.php",
+   "fetched": "2026-12-25T18:46:16+00:00",
+   "sha256_source": "bcdfc04318f0dd82ca87e561e92ee6b2c2916961d47fb331456c87a0a4459cf1"
+  },
+  {
+   "contest": "calgary-2016",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/calgary/calgary-2016/scoreboard/20181005-wayback-f541e2dc/page.html",
+   "url": "http://cpc.cpsc.ucalgary.ca/ccpc/2016/contest/div1/scores.php",
+   "fetched": "2026-12-25T18:46:13+00:00",
+   "sha256_source": "3bb008b62eda6d7b152794e010acfd82fe577bdd3e337bb1cc1426d8e2bc3839"
+  },
+  {
    "contest": "caribbean-local-2012",
    "artifact": "scoreboard",
    "shard": 10,
@@ -8768,6 +8798,16 @@
    "url": "https://neerc.ifmo.ru/archive/2013/central/standings.html",
    "fetched": "2026-09-04T10:28:41+00:00",
    "sha256_source": "c6c56781d044d1075a0a6fd63305e92e1d554b5561c77998b636c81ac978501f"
+  },
+  {
+   "contest": "central-russia-2014",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/central-russia/central-russia-2014/scoreboard/20160325-wayback-e223401c/acm_info_2014_5.pdf",
+   "url": "http://rgata.ru/arch/acm_info_2014_5.pdf",
+   "fetched": "2026-12-25T18:47:35+00:00",
+   "sha256_source": "405924fcb15395ddb043053bef11177ffd1f96d33723cf39c5ddcd50ee54533e"
   },
   {
    "contest": "central-russia-2014",
@@ -24838,6 +24878,16 @@
   },
   {
    "contest": "north-russia-2010",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/north-russia/north-russia-2010/scoreboard/20261225-live-b0f07d1d/standings.xml",
+   "url": "https://neerc.ifmo.ru/archive/2010/northern/standings.xml",
+   "fetched": "2026-12-25T18:50:31+00:00",
+   "sha256_source": "263b464b6c357dbfe7ea1c84bd3cd6c2dbca9939ce60a4438485917200164d5b"
+  },
+  {
+   "contest": "north-russia-2010",
    "artifact": "standings",
    "shard": 10,
    "repo": "replay-10",
@@ -24895,6 +24945,16 @@
    "url": "https://neerc.ifmo.ru/archive/2011/northern/standings.html",
    "fetched": "2026-11-16T16:17:21+00:00",
    "sha256_source": "946632c3b0d0bee25722c7bd691365690db5e885802dfec2ffac948c786004b1"
+  },
+  {
+   "contest": "north-russia-2011",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/north-russia/north-russia-2011/scoreboard/20261225-live-81726ea3/north-2011-log.rar",
+   "url": "https://neerc.ifmo.ru/archive/2011/northern/north-2011-log.rar",
+   "fetched": "2026-12-25T18:51:50+00:00",
+   "sha256_source": "1800d0084f42083e4593e02278b55d5ad2f5c59a6ef89d6f337e236b15b29ad3"
   },
   {
    "contest": "north-russia-2011",
@@ -37392,6 +37452,26 @@
    "fetched": "2026-11-02T02:39:36+00:00",
    "sha256_source": "f97fe66c761602e1d1b51eb6144589c4eb5e2caea42581f90044b1531f6d885d",
    "at": "a/ukraine/ukraine-2018/web-mirror/20240721-wayback-2a36475e/page.doc"
+  },
+  {
+   "contest": "unb-fall-2010",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/unb-fall/unb-fall-2010/report/20160726-wayback-324c0d29/contest_summary.html",
+   "url": "http://www.cs.unb.ca/programmingclub/contests/10022010/contest_summary.html",
+   "fetched": "2026-12-25T18:55:27+00:00",
+   "sha256_source": "b7f85dcffa03b7bf449e7958e6e55aa1f9ad8ef29b800a471db23bd52b497f73"
+  },
+  {
+   "contest": "unb-fall-2010",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/unb-fall/unb-fall-2010/report/20261225-live-934dfe3d/contest_summary.html",
+   "url": "http://www.cs.unb.ca/programmingclub/contests/10022010/contest_summary.html",
+   "fetched": "2026-12-25T18:55:19+00:00",
+   "sha256_source": "b7f85dcffa03b7bf449e7958e6e55aa1f9ad8ef29b800a471db23bd52b497f73"
   },
   {
    "contest": "urals-qualification-2015",
