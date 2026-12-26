@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T05:41:56+00:00",
+ "generated": "2026-12-26T05:54:16+00:00",
  "shard": 10,
  "shards": {
   "1": "replay",
@@ -29114,6 +29114,16 @@
    "url": "http://acm.ro/results.htm",
    "fetched": "2026-04-15T08:26:16Z",
    "sha256_source": "81e5619b90fb386d51917099f3b5fe0b45ed12f14c59201399bb11c0b4e41714"
+  },
+  {
+   "contest": "seerc-2014",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/seerc/seerc-2014/report/20240703-wayback-1937a637/report.htm",
+   "url": "http://acm.ro/2014/report.htm",
+   "fetched": "2026-12-26T05:50:41+00:00",
+   "sha256_source": "a943b17a0434fccfcf31a3268e4762543a4722cb5fc26ce5e427186f039afad2"
   },
   {
    "contest": "seerc-2014",
