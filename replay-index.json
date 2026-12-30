@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T05:54:16+00:00",
+ "generated": "2026-12-30T07:31:39+00:00",
  "shard": 10,
  "shards": {
   "1": "replay",
@@ -365,10 +365,40 @@
    "artifact": "scoreboard",
    "shard": 10,
    "repo": "replay-10",
+   "path": "a/alberta/alberta-2010/scoreboard/20150904-wayback-96960fb2/101016Bboard.html",
+   "url": "https://www.andrew.cmu.edu/course/15-295-archive/f10/101016Bboard.html",
+   "fetched": "2026-12-30T00:54:19+00:00",
+   "sha256_source": "5b2f62935e83746cac73e3d5755af6c6d0995f9b96cda0d79f3a7963b4b238c0"
+  },
+  {
+   "contest": "alberta-2010",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
    "path": "a/alberta/alberta-2010/scoreboard/2026-09-01-wayback-ee014f52/page.html",
    "url": "https://web.archive.org/web/20111228161818/http://webdocs.cs.ualberta.ca/~contest/ACPC2010/contest/scores.php",
    "fetched": "2026-09-01T08:45:32+00:00",
    "sha256_source": "9293f8636568fc2bc8d5c752b5613fd1b0ac6814b145011c11b05b98a44d0b52"
+  },
+  {
+   "contest": "alberta-2010",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/alberta/alberta-2010/scoreboard/20261230-live-84a8222d/101016Bboard.html",
+   "url": "https://www.andrew.cmu.edu/course/15-295-archive/f10/101016Bboard.html",
+   "fetched": "2026-12-30T00:53:02+00:00",
+   "sha256_source": "5b2f62935e83746cac73e3d5755af6c6d0995f9b96cda0d79f3a7963b4b238c0"
+  },
+  {
+   "contest": "alberta-2010",
+   "artifact": "web",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/alberta/alberta-2010/web/20111018-wayback-72d69b7a/page.html",
+   "url": "http://ugweb.cs.ualberta.ca/~acpc/2010",
+   "fetched": "2026-12-30T00:55:47+00:00",
+   "sha256_source": "273ab37aeee5cf37771214a7c853cf69b9b429d33cbb41d2ebb21ccce31eae3c"
   },
   {
    "contest": "alberta-2011",
@@ -14072,6 +14102,16 @@
    "url": "https://imcs.dvfu.ru/cats/rank_table_content?cache=1;cid=1821567;clist=1821567;hide_ooc=1;hide_virtual=1;sid=",
    "fetched": "2026-09-01T07:58:58+00:00",
    "sha256_source": "ba1a2da474b65e2ace0f1d4c4b8309af9794d135686fa50b24e31e3c2ff6c4e0"
+  },
+  {
+   "contest": "fau-winter-2012",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/fau-winter/fau-winter-2012/scoreboard/20120708-wayback-c6064e74/page.html",
+   "url": "http://icpc.informatik.uni-erlangen.de/local_winter_2012.php",
+   "fetched": "2026-12-30T00:56:33+00:00",
+   "sha256_source": "7623586c9dfb1de29ccde2d98b5827a12ddbe64c2c9c6408fd77a92d390b3dc2"
   },
   {
    "contest": "fuzhou-2010",
@@ -34119,6 +34159,26 @@
    "url": "https://icpc.global/regionals/finder/SCPC-2018/standings",
    "fetched": "2026-04-26",
    "sha256_source": "c3c1812935e9d31f180f35c476754af02bdfef1368ab39a0e45ee2d0a37be09b"
+  },
+  {
+   "contest": "syria-2018",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/syria/syria-2018/report/20181122-wayback-b949b759/page.html",
+   "url": "https://codeforces.com/blog/entry/63335",
+   "fetched": "2026-12-30T01:01:17+00:00",
+   "sha256_source": "1bb77a239e424e1de1eb94196e4215e3dedc595074bc2266a06e44d32a430077"
+  },
+  {
+   "contest": "syria-2018",
+   "artifact": "report",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/syria/syria-2018/report/20261230-live-836c6400/page.html",
+   "url": "https://codeforces.com/blog/entry/63335",
+   "fetched": "2026-12-30T00:58:47+00:00",
+   "sha256_source": "a34d170a02840143eedb5442c3ad17330af5586d117ab657dd5ce019a5cbb646"
   },
   {
    "contest": "syria-2018",
