@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T07:31:39+00:00",
+ "generated": "2026-12-31T10:52:15+00:00",
  "shard": 10,
  "shards": {
   "1": "replay",
@@ -41506,6 +41506,16 @@
    "sha256_source": "30c94d0ba331f297f44deb9e3ec902ca4a3669695ae8b7c9948e7b35c989b31c"
   },
   {
+   "contest": "wf-2011",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/wf/wf-2011/winners/20130709-wayback-86b381c6/page.html",
+   "url": "http://icpc.baylor.edu/community/history-icpc-2011",
+   "fetched": "2026-12-31T00:32:09+00:00",
+   "sha256_source": "1c5b136c8636f8eb36251441660e259e8b7be23d92ba81a26144af9db9674150"
+  },
+  {
    "contest": "wf-2012",
    "artifact": "rankings",
    "shard": 10,
@@ -41636,6 +41646,16 @@
    "sha256_source": "970336f08e11bca97017c0f1fa48d3ab2441040f9117a4702107ba38999e7d1f"
   },
   {
+   "contest": "wf-2013",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/wf/wf-2013/winners/20140415-wayback-e9721dc3/page.html",
+   "url": "http://icpc.baylor.edu/community/history-icpc-2013",
+   "fetched": "2026-12-31T00:32:13+00:00",
+   "sha256_source": "8aa36256d539165f77d119dbb15504d73c82f2291ef42913c33af36489544062"
+  },
+  {
    "contest": "wf-2014",
    "artifact": "scoreboard",
    "shard": 10,
@@ -41710,6 +41730,16 @@
    "artifact": "winners",
    "shard": 10,
    "repo": "replay-10",
+   "path": "a/wf/wf-2014/winners/20150309-wayback-bdc3c532/page.html",
+   "url": "http://icpc.baylor.edu/community/history-icpc-2014",
+   "fetched": "2026-12-31T00:32:15+00:00",
+   "sha256_source": "1d9414955aff4f518d91c02b13740d89a2f432929e46145e20dd018f9f5e310f"
+  },
+  {
+   "contest": "wf-2014",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
    "path": "a/wf/wf-2014/winners/20261212-live-36a29220/page.html",
    "url": "https://news.icpc.global/wf2014/",
    "fetched": "2026-12-12T19:20:46+00:00",
@@ -41764,6 +41794,16 @@
    "url": "https://icpc.global/regionals/finder/World-Finals-2015/standings",
    "fetched": "2026-04-26",
    "sha256_source": "a5ad537a01ecb068c9698e7becba7f228bbd33422bb29860591a5420dc1c484c"
+  },
+  {
+   "contest": "wf-2015",
+   "artifact": "winners",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/wf/wf-2015/winners/20150625-wayback-a6cb0e6b/page.html",
+   "url": "http://icpc.baylor.edu/community/history-icpc-2015",
+   "fetched": "2026-12-31T00:32:18+00:00",
+   "sha256_source": "9dec76c26db1211ea2a05be8c7083bf8cd384a433af15fc23599a05fcab87231"
   },
   {
    "contest": "wf-2016",
