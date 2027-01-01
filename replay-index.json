@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T10:52:15+00:00",
+ "generated": "2027-01-01T02:27:55+00:00",
  "shard": 10,
  "shards": {
   "1": "replay",
@@ -13445,6 +13445,16 @@
   },
   {
    "contest": "far-east-russia-qualification-2017",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/far-east-russia-qualification/far-east-russia-qualification-2017/scoreboard/20270101-live-d03da031/page.html",
+   "url": "https://imcs.dvfu.ru/cats/rank_table_content?cache=1;cid=1179963;clist=1179963;hide_ooc=1;hide_virtual=1;sid=",
+   "fetched": "2027-01-01T02:21:13+00:00",
+   "sha256_source": "6fa499583d1249f4df70eb93babb3ac44ae62812caf30ac33bdcde4d977b43fe"
+  },
+  {
+   "contest": "far-east-russia-qualification-2017",
    "artifact": "standings",
    "shard": 10,
    "repo": "replay-10",
@@ -13452,6 +13462,16 @@
    "url": "https://icpc.global/regionals/finder/FEQ-2018/standings",
    "fetched": "2026-04-26",
    "sha256_source": "cc2c44641ba5d9443b8ee9de392f5a5ebcb82fc4972d8de3f56fa30633e51989"
+  },
+  {
+   "contest": "far-east-russia-qualification-2018",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/far-east-russia-qualification/far-east-russia-qualification-2018/scoreboard/20270101-live-39c86428/page.html",
+   "url": "https://imcs.dvfu.ru/cats/rank_table_content?cache=1;cid=1821559;clist=1821559;hide_ooc=1;hide_virtual=1;sid=",
+   "fetched": "2027-01-01T02:21:14+00:00",
+   "sha256_source": "7b3f38df2ad196a95368a22822a54569efb9539c3ee85146770aafc938532de7"
   },
   {
    "contest": "far-east-russia-2010",
