@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T02:27:55+00:00",
+ "generated": "2027-01-01T04:10:56+00:00",
  "shard": 10,
  "shards": {
   "1": "replay",
@@ -2569,6 +2569,26 @@
   },
   {
    "contest": "bapc-prelims-2010",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/bapc-prelims/bapc-prelims-2010/scoreboard/20101026-wayback-d7c83930/page.html",
+   "url": "http://judge.a-eskwadraat.nl/public/",
+   "fetched": "2027-01-01T03:33:11+00:00",
+   "sha256_source": "e7f8876cdf12e07a3d2d7f606f82d454605934fd646b7944a213251b0fd37611"
+  },
+  {
+   "contest": "bapc-prelims-2010",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/bapc-prelims/bapc-prelims-2010/scoreboard/20101027-wayback-dfc818b7/page.html",
+   "url": "http://ch.tudelft.nl/chipcie/score/",
+   "fetched": "2027-01-01T03:34:20+00:00",
+   "sha256_source": "8fa58dd5da34f0fc061889a44a8b650c1737a25e7db0c76e3d7b34c751b95c34"
+  },
+  {
+   "contest": "bapc-prelims-2010",
    "artifact": "web-mirror",
    "shard": 10,
    "repo": "replay-10",
@@ -2576,6 +2596,26 @@
    "url": "http://2010.bapc.eu/",
    "fetched": "2026-09-07T19:19:25+00:00",
    "sha256_source": "95ca45d4628c8170600902872788e292ef220c502f9f9c633fe51d38429814e1"
+  },
+  {
+   "contest": "bapc-prelims-2011",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/bapc-prelims/bapc-prelims-2011/scoreboard/20111128-wayback-99f57132/page.html",
+   "url": "http://eapc.gewis.nl/scoreboard/",
+   "fetched": "2027-01-01T03:35:01+00:00",
+   "sha256_source": "adf2f49692d1364acb113c9df9121d5770a688f9d0377ae5fb4af3f1f79369fb"
+  },
+  {
+   "contest": "bapc-prelims-2011",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/bapc-prelims/bapc-prelims-2011/scoreboard/20121012-wayback-8d4e99eb/page.html",
+   "url": "http://www.deleidscheflesch.nl/lkp/public/",
+   "fetched": "2027-01-01T03:35:22+00:00",
+   "sha256_source": "1ee9c38e22be924bc3dc9dcbc2f458349e2b50b4de25f348f689b1fb5c458004"
   },
   {
    "contest": "bapc-prelims-2012",
@@ -15532,6 +15572,48 @@
    "url": "https://icpc.global/regionals/finder/GP-Centroamerica-2019/standings",
    "fetched": "2026-04-26",
    "sha256_source": "f7888c4c001a48288613d02593dc65f7fe9ae640e596e29ac0c2e7eea75df910"
+  },
+  {
+   "contest": "gran-premio-mexico-premio-1-2015",
+   "artifact": "standings",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/gran-premio-mexico-premio-1/gran-premio-mexico-premio-1-2015/standings/20240607-wayback-ceb3268c/standings_20151019.pdf",
+   "url": "http://acm.iteso.mx/share/standings_20151019.pdf",
+   "fetched": "2027-01-01T03:35:59+00:00",
+   "sha256_source": "56693ec029cdb023e3684fbff5c7abf95393bfee6b40c6ca9c79b19b4975439d"
+  },
+  {
+   "contest": "gran-premio-mexico-premio-1-2015",
+   "artifact": "standings",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/gran-premio-mexico-premio-1/gran-premio-mexico-premio-1-2015/standings/20270101-live-f88ceb92/standings_20151019.pdf",
+   "url": "http://acm.iteso.mx/share/standings_20151019.pdf",
+   "fetched": "2027-01-01T03:35:25+00:00",
+   "sha256_source": "56693ec029cdb023e3684fbff5c7abf95393bfee6b40c6ca9c79b19b4975439d",
+   "at": "a/gran-premio-mexico-premio-1/gran-premio-mexico-premio-1-2015/standings/20240607-wayback-ceb3268c/standings_20151019.pdf"
+  },
+  {
+   "contest": "gran-premio-mexico-round-1-2018",
+   "artifact": "standings",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2018/standings/20221205-wayback-c852a359/score_acumulado_tercera_fecha_3.pdf",
+   "url": "http://acm.iteso.mx/share/score_acumulado_tercera_fecha_3.pdf",
+   "fetched": "2027-01-01T03:36:03+00:00",
+   "sha256_source": "f8707621ec0fab0241e71636c7e94c62741ad26e4c5b96046ddd0b4180fe7993"
+  },
+  {
+   "contest": "gran-premio-mexico-round-1-2018",
+   "artifact": "standings",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2018/standings/20270101-live-8b7f1f2d/score_acumulado_tercera_fecha_3.pdf",
+   "url": "http://acm.iteso.mx/share/score_acumulado_tercera_fecha_3.pdf",
+   "fetched": "2027-01-01T03:36:01+00:00",
+   "sha256_source": "f8707621ec0fab0241e71636c7e94c62741ad26e4c5b96046ddd0b4180fe7993",
+   "at": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2018/standings/20221205-wayback-c852a359/score_acumulado_tercera_fecha_3.pdf"
   },
   {
    "contest": "gran-premio-mexico-2015",
@@ -34221,6 +34303,16 @@
    "sha256_source": "6098308a010cd1b6b1a531ccf6947f90d9fb2d13d76926ac2425fb660981d774"
   },
   {
+   "contest": "taiwan-ncpc-2011",
+   "artifact": "rankings",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/taiwan-ncpc/taiwan-ncpc-2011/rankings/20270101-live-173d775d/page.html",
+   "url": "https://computerworld.netlify.app/2011/11/100",
+   "fetched": "2027-01-01T03:44:06+00:00",
+   "sha256_source": "0efd907ba5d009102b0107cf95a6c418cd41d9141b0481ed403c06f17ddaf29d"
+  },
+  {
    "contest": "taiwan-ncpc-2012",
    "artifact": "standings",
    "shard": 10,
@@ -34349,6 +34441,26 @@
    "url": "https://icpc.global/regionals/finder/Taiwan-NCPU-National-2017/standings",
    "fetched": "2026-04-26",
    "sha256_source": "01ebcf0d913912897665176cc78d6613fbcbf4ae0e7ea9a95f2b505c3b5760ed"
+  },
+  {
+   "contest": "taiwan-ncpc-2016",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/taiwan-ncpc/taiwan-ncpc-2016/scoreboard/20161020-wayback-ff87e2d1/page.html",
+   "url": "http://140.117.6.92/",
+   "fetched": "2027-01-01T03:45:07+00:00",
+   "sha256_source": "3c2b725797923fd2908c553306b4fe49e7dc2fe025d34a38c576bc898a27eac9"
+  },
+  {
+   "contest": "taiwan-ncpc-2018",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/taiwan-ncpc/taiwan-ncpc-2018/scoreboard/20210226-wayback-971fcdea/index.html",
+   "url": "https://ncpc.ntnu.edu.tw/ncpc2018/sb/index.html",
+   "fetched": "2027-01-01T03:46:00+00:00",
+   "sha256_source": "d8621a0293cd8a7ed58f5b7e76873bd330e87ebcf319e132f52a9ec617a85ad1"
   },
   {
    "contest": "taiwan-online-2015",
