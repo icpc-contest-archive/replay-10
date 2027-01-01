@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T04:10:56+00:00",
+ "generated": "2027-01-01T04:54:31+00:00",
  "shard": 10,
  "shards": {
   "1": "replay",
@@ -34424,6 +34424,16 @@
   },
   {
    "contest": "taiwan-ncpc-2016",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/taiwan-ncpc/taiwan-ncpc-2016/scoreboard/20161020-wayback-ff87e2d1/page.html",
+   "url": "http://140.117.6.92/",
+   "fetched": "2027-01-01T03:45:07+00:00",
+   "sha256_source": "3c2b725797923fd2908c553306b4fe49e7dc2fe025d34a38c576bc898a27eac9"
+  },
+  {
+   "contest": "taiwan-ncpc-2016",
    "artifact": "standings",
    "shard": 10,
    "repo": "replay-10",
@@ -34441,16 +34451,6 @@
    "url": "https://icpc.global/regionals/finder/Taiwan-NCPU-National-2017/standings",
    "fetched": "2026-04-26",
    "sha256_source": "01ebcf0d913912897665176cc78d6613fbcbf4ae0e7ea9a95f2b505c3b5760ed"
-  },
-  {
-   "contest": "taiwan-ncpc-2016",
-   "artifact": "scoreboard",
-   "shard": 10,
-   "repo": "replay-10",
-   "path": "a/taiwan-ncpc/taiwan-ncpc-2016/scoreboard/20161020-wayback-ff87e2d1/page.html",
-   "url": "http://140.117.6.92/",
-   "fetched": "2027-01-01T03:45:07+00:00",
-   "sha256_source": "3c2b725797923fd2908c553306b4fe49e7dc2fe025d34a38c576bc898a27eac9"
   },
   {
    "contest": "taiwan-ncpc-2018",
