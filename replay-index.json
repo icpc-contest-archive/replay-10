@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T14:30:55+00:00",
+ "generated": "2027-01-01T14:43:49+00:00",
  "shard": 10,
  "shards": {
   "1": "replay",
@@ -329,6 +329,26 @@
    "url": "https://codeforces.com/gym/102056/standings",
    "fetched": "2026-09-01T07:50:36+00:00",
    "sha256_source": "d23e1b9138b78334dee1aa9962d2ed2486c8727ec8a6881bfcdd37d92f3b1505"
+  },
+  {
+   "contest": "aec-2018",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/aec/aec-2018/scoreboard/20270101-live-575bed55/page.html",
+   "url": "https://codeforces.com/gym/102056/standings/page/2",
+   "fetched": "2027-01-01T14:41:29+00:00",
+   "sha256_source": "ab1b34104bb5eec326ea5623eb72c49748d0b4e6eb649ac90a961c50383e7514"
+  },
+  {
+   "contest": "aec-2018",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/aec/aec-2018/scoreboard/20270101-live-bf4f136f/page.html",
+   "url": "https://codeforces.com/gym/102056/standings/page/3",
+   "fetched": "2027-01-01T14:41:29+00:00",
+   "sha256_source": "d056a848bd7ffab1bb85de957fa5d59751b2063f333e55896c4e286307351bff"
   },
   {
    "contest": "aec-2018",
@@ -22940,6 +22960,26 @@
   },
   {
    "contest": "nanjing-2018",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/nanjing/nanjing-2018/scoreboard/20270101-live-14fd98f6/page.html",
+   "url": "https://codeforces.com/gym/101981/standings/page/3",
+   "fetched": "2027-01-01T14:41:29+00:00",
+   "sha256_source": "d2391c155d3b36ce7e33f1764c6586ad23ef3d9623efa5cd60b067222c9ca7bf"
+  },
+  {
+   "contest": "nanjing-2018",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/nanjing/nanjing-2018/scoreboard/20270101-live-ec497ac3/page.html",
+   "url": "https://codeforces.com/gym/101981/standings/page/2",
+   "fetched": "2027-01-01T14:41:29+00:00",
+   "sha256_source": "0fa3481387872188e43ebbced931ee014a2492c7f57d6ff9112e07ee6e7ab853"
+  },
+  {
+   "contest": "nanjing-2018",
    "artifact": "standings",
    "shard": 10,
    "repo": "replay-10",
@@ -42276,6 +42316,16 @@
    "url": "https://codeforces.com/gym/102012/standings",
    "fetched": "2026-09-01T08:39:40+00:00",
    "sha256_source": "ed5012809f0bc3ccbcadbc55d2a8c1be437b00b9bda42c10d46d866608dfe633"
+  },
+  {
+   "contest": "xuzhou-2018",
+   "artifact": "scoreboard",
+   "shard": 10,
+   "repo": "replay-10",
+   "path": "a/xuzhou/xuzhou-2018/scoreboard/20270101-live-f00a089f/page.html",
+   "url": "https://codeforces.com/gym/102012/standings/page/2",
+   "fetched": "2027-01-01T14:41:29+00:00",
+   "sha256_source": "d3e7b56e7a3daa388633279a26f6ddebbb72f7da2891febfb337ee2de8978c5d"
   },
   {
    "contest": "xuzhou-2018",
